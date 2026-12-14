@@ -1,0 +1,1517 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 8 · Tourism & Travel — Homework · IELTS 4.0–5.0</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Noto+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0f2a3a; --ink2:#2c4757; --muted:#647b8b; --bg:#f3f6fb; --card:#ffffff;
+  --teal:#0e9aa7; --teal-d:#0a6f79; --teal-l:#e3f5f6; --coral:#ff7a59; --coral-l:#fff0eb;
+  --sun:#ffbf3c; --sun-l:#fff7e3; --leaf:#22a565; --leaf-l:#e6f7ee; --red:#e5484d; --red-l:#fdecec;
+  --violet:#6c5ce7; --violet-l:#efedfd; --line:#e2e8f0; --indigo:#3f3cbb;
+  --shadow:0 12px 32px -16px rgba(15,42,58,.25); --shadow-s:0 4px 14px -8px rgba(15,42,58,.25);
+  --r:18px; --ipa:"Noto Sans","Doulos SIL","Charis SIL","Segoe UI","Lucida Sans Unicode",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Be Vietnam Pro",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:16px}
+h1,h2,h3{font-family:"Fraunces",Georgia,serif;letter-spacing:-.01em;line-height:1.2}
+button,input,select,textarea{font:inherit;color:inherit}
+.hidden{display:none!important}
+
+/* HERO */
+.hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(125deg,#2b2a86 0%,#3f3cbb 30%,#0e9aa7 70%,#ff8a63 100%);padding:38px 20px 70px}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.08)}
+.hero::before{width:440px;height:440px;right:-130px;top:-170px}
+.hero::after{width:260px;height:260px;left:-80px;bottom:-140px;background:rgba(255,191,60,.18)}
+.hero-in{max-width:1180px;margin:0 auto;position:relative;z-index:1}
+.kicker{display:inline-flex;gap:8px;align-items:center;font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:rgba(255,255,255,.16);padding:6px 12px;border-radius:99px}
+.hw-badge{display:inline-block;background:var(--sun);color:#3b2a00;font-weight:800;font-size:13px;padding:5px 12px;border-radius:99px;margin-left:8px;letter-spacing:.05em;text-transform:uppercase;vertical-align:middle}
+.hero h1{font-size:clamp(34px,6vw,58px);margin:14px 0 6px}
+.hero .sub{margin:0;opacity:.93;font-size:clamp(15px,2vw,18px);max-width:780px}
+.wave{position:absolute;left:0;right:0;bottom:-1px;z-index:1;display:block;width:100%;height:46px}
+.student{margin-top:24px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:12px;border-radius:16px;backdrop-filter:blur(6px)}
+.student label{display:flex;align-items:center;gap:10px;font-weight:600;flex:1 1 320px}
+.student input{flex:1;min-width:0;border:none;border-radius:12px;padding:10px 14px;background:#fff;color:var(--ink);outline:none}
+.student select{border:none;border-radius:12px;padding:10px 12px;background:#fff;color:var(--ink);cursor:pointer}
+.prog{background:#fff;color:var(--ink);border-radius:12px;padding:9px 14px;font-weight:600;font-size:14px}
+.prog b{color:var(--coral)}
+
+/* TABS */
+.tabs{position:sticky;top:0;z-index:50;background:rgba(243,246,251,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.tabs-in{max-width:1180px;margin:0 auto;display:flex;gap:6px;overflow-x:auto;padding:10px 16px;scrollbar-width:none}
+.tabs-in::-webkit-scrollbar{display:none}
+.tab-btn{flex:0 0 auto;border:1px solid transparent;background:transparent;padding:9px 16px;border-radius:99px;font-weight:600;color:var(--ink2);cursor:pointer;transition:.2s;display:flex;align-items:center;gap:8px;white-space:nowrap}
+.tab-btn:hover{background:#fff;border-color:var(--line)}
+.tab-btn.active{background:var(--ink);color:#fff}
+.tab-btn .dot{width:8px;height:8px;border-radius:50%;background:var(--leaf);display:none}
+.tab-btn.done .dot{display:inline-block}
+main{max-width:1180px;margin:0 auto;padding:28px 16px 90px}
+.tab{display:none;animation:fade .35s ease}
+.tab.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.sec-title{margin:6px 0 18px}
+.sec-title h2{font-size:clamp(26px,4vw,36px);margin:4px 0 0}
+.sec-title p{margin:4px 0 0;color:var(--muted)}
+.pill{display:inline-block;font-size:12px;font-weight:700;padding:4px 10px;border-radius:99px;background:var(--violet-l);color:var(--indigo);letter-spacing:.03em;text-transform:uppercase}
+h3.part{font-size:24px;margin:34px 0 14px;display:flex;align-items:center;gap:10px}
+h3.part::before{content:"";width:10px;height:28px;border-radius:6px;background:linear-gradient(var(--indigo),var(--teal))}
+
+/* CARDS / THEORY */
+.card{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:22px;border:1px solid var(--line)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.theory{background:linear-gradient(180deg,#fff,#fbfcff);border:1px solid #d9dcf6;border-left:6px solid var(--indigo);border-radius:var(--r);padding:20px 22px;margin:16px 0;box-shadow:var(--shadow-s)}
+.theory h4{margin:0 0 8px;font-size:18px}
+.theory p{margin:6px 0}
+.theory ul,.theory ol{margin:6px 0;padding-left:22px}
+.theory li{margin:3px 0}
+.recap-tag{display:inline-block;font-size:11px;font-weight:800;color:var(--indigo);background:var(--violet-l);border-radius:6px;padding:2px 8px;margin-left:6px;vertical-align:middle;letter-spacing:.04em}
+.tip{background:var(--sun-l);border:1px solid #ffe2a0;border-radius:14px;padding:12px 16px;margin:12px 0;font-size:15px}
+.tip b:first-child{color:#b07400}
+.warn{background:var(--red-l);border:1px solid #f8c9ca;border-radius:14px;padding:12px 16px;margin:12px 0;font-size:15px}
+.model{background:#f7fafc;border:1px dashed #b8cad6;border-radius:14px;padding:14px 16px;margin:10px 0}
+.model p{margin:4px 0}
+table.tbl{width:100%;border-collapse:separate;border-spacing:0;margin:10px 0;font-size:15px;overflow:hidden;border-radius:12px;border:1px solid var(--line)}
+.tbl th{background:var(--ink);color:#fff;text-align:left;padding:10px 12px;font-weight:600}
+.tbl td{padding:9px 12px;border-top:1px solid var(--line);vertical-align:top;background:#fff}
+.tbl tr:nth-child(even) td{background:#f9fbfc}
+.kw{font-weight:700;color:var(--teal-d)}
+.op{font-weight:700;color:var(--coral)}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:99px;background:#fff;border:1px solid var(--line);font-size:14px;cursor:pointer;margin:3px;transition:.15s}
+.chip:hover{border-color:var(--indigo);color:var(--indigo)}
+.chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.idea{border-radius:14px;padding:14px 16px;background:#fff;border:1px solid var(--line)}
+.idea h5{margin:0 0 6px;font-size:15px}
+.idea ul{margin:0;padding-left:18px;font-size:15px}
+.peel span{padding:1px 3px;border-radius:5px}
+.peel .p{background:#dff4f6}.peel .e{background:#fff1d6}.peel .x{background:#ffe4dc}.peel .l{background:#e9e6fd}
+.legend{display:flex;flex-wrap:wrap;gap:8px;font-size:13px;margin:6px 0}
+.legend span{padding:2px 8px;border-radius:6px}
+
+/* OVERVIEW tasks */
+.task-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.task{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;cursor:pointer;transition:.2s;box-shadow:var(--shadow-s)}
+.task:hover{transform:translateY(-2px);border-color:var(--indigo)}
+.task .ic{font-size:26px;line-height:1}
+.task b{display:block}
+.task small{color:var(--muted)}
+.task .st{margin-left:auto;font-size:12px;font-weight:700;padding:3px 9px;border-radius:99px;background:#f1f5f8;color:var(--muted);white-space:nowrap}
+.task.done .st{background:var(--leaf-l);color:var(--leaf)}
+.recap{border-radius:16px;padding:14px 16px;background:#fff;border:1px solid var(--line);border-top:4px solid var(--cc,var(--teal))}
+.recap h5{margin:0 0 4px;font-size:16px}
+.recap p{margin:0;font-size:14.5px;color:var(--ink2)}
+
+/* BUTTONS */
+.btn{display:inline-flex;align-items:center;gap:8px;border:none;border-radius:12px;padding:10px 16px;font-weight:600;cursor:pointer;background:var(--teal);color:#fff;transition:.15s;text-decoration:none;font-size:15px}
+.btn:hover{background:var(--teal-d);transform:translateY(-1px)}
+.btn:disabled{opacity:.5;cursor:not-allowed;transform:none}
+.btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.btn.ghost:hover{border-color:var(--teal);color:var(--teal-d)}
+.btn.coral{background:var(--coral)}
+.btn.coral:hover{background:#ec6040}
+.btn.indigo{background:var(--indigo)}
+.btn.sm{padding:6px 11px;font-size:13px;border-radius:10px}
+.icon-btn{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:#fff;display:inline-grid;place-items:center;cursor:pointer;transition:.15s;flex:0 0 auto;padding:0;font-size:15px}
+.icon-btn:hover{border-color:var(--teal);background:var(--teal-l)}
+.icon-btn svg{width:17px;height:17px}
+.say-mini{width:26px;height:26px;border-radius:50%;border:none;background:var(--teal-l);color:var(--teal-d);display:inline-grid;place-items:center;cursor:pointer;flex:0 0 auto;padding:0;transition:.15s;vertical-align:middle}
+.say-mini:hover{background:var(--teal);color:#fff}
+.say-mini svg{width:13px;height:13px}
+.speaking-now{animation:pulseT 1s infinite}
+@keyframes pulseT{0%,100%{box-shadow:0 0 0 0 rgba(14,154,167,.45)}50%{box-shadow:0 0 0 7px rgba(14,154,167,0)}}
+
+/* RECORDER */
+.rec-w{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:10px}
+.btn-rec,.btn-play,.btn-cmp,.btn-dl{display:inline-flex;align-items:center;gap:6px;border-radius:99px;border:1px solid var(--line);background:#fff;padding:7px 13px;font-size:14px;font-weight:600;cursor:pointer;transition:.15s;text-decoration:none;color:var(--ink)}
+.btn-rec svg,.btn-play svg,.btn-cmp svg{width:15px;height:15px}
+.btn-rec:hover{border-color:var(--red);color:var(--red)}
+.btn-rec.recording{background:var(--red);color:#fff;border-color:var(--red);animation:pulseR 1.2s infinite}
+@keyframes pulseR{0%,100%{box-shadow:0 0 0 0 rgba(229,72,77,.5)}50%{box-shadow:0 0 0 8px rgba(229,72,77,0)}}
+.btn-play:disabled,.btn-cmp:disabled{opacity:.4;cursor:not-allowed}
+.btn-play.ready{border-color:var(--leaf);color:var(--leaf)}
+.btn-cmp.ready{border-color:var(--violet);color:var(--violet)}
+.rec-time{font-size:13px;color:var(--red);font-weight:700;font-variant-numeric:tabular-nums}
+.rec-w.compact .btn-rec,.rec-w.compact .btn-play,.rec-w.compact .btn-cmp{width:36px;height:36px;padding:0;justify-content:center}
+.rec-w.compact{margin:0;gap:6px}
+
+/* EXERCISES */
+.ex{background:#fff;border-radius:var(--r);border:1px solid var(--line);box-shadow:var(--shadow-s);margin:16px 0;overflow:hidden}
+.ex-h{display:flex;gap:14px;align-items:flex-start;padding:18px 20px 6px}
+.ex-n{flex:0 0 auto;min-width:38px;height:38px;padding:0 8px;border-radius:12px;background:linear-gradient(135deg,var(--indigo),var(--teal));color:#fff;font-weight:800;display:grid;place-items:center;font-size:15px}
+.ex-h h4{margin:2px 0 2px;font-size:17px}
+.ex-i{margin:0;color:var(--muted);font-size:15px}
+.ex-b{padding:10px 20px 16px}
+.ex-f{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:12px 20px;background:#f8fafc;border-top:1px solid var(--line)}
+.ex-f:empty{display:none}
+.score{font-weight:700;padding:6px 12px;border-radius:99px;font-size:14px}
+.score.good{background:var(--leaf-l);color:var(--leaf)}
+.score.mid{background:var(--sun-l);color:#a26a00}
+.score.low{background:var(--red-l);color:var(--red)}
+.q{display:block;margin:10px 0}
+.q > span{display:block;font-weight:600;margin-bottom:6px}
+.inp,textarea.inp,select.inp{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:9px 12px;background:#fff;outline:none;transition:.15s}
+textarea.inp{resize:vertical;min-height:70px;line-height:1.55}
+.inp:focus{border-color:var(--teal);box-shadow:0 0 0 4px rgba(14,154,167,.12)}
+.inp.ok{border-color:var(--leaf);background:var(--leaf-l)}
+.inp.bad{border-color:var(--red);background:var(--red-l)}
+.inp:disabled{background:#f4f7fa;color:var(--ink2)}
+.inl{display:inline-block;width:auto;min-width:130px;padding:5px 10px;margin:2px 4px}
+.key{display:none;margin-top:10px;background:var(--leaf-l);border:1px solid #bfe8d1;border-radius:12px;padding:10px 14px;font-size:15px;margin:0 20px 16px}
+.key.show{display:block}
+.key b{color:var(--leaf)}
+.row-q{display:grid;grid-template-columns:32px 1fr;gap:10px;align-items:start;padding:10px 0;border-bottom:1px dashed var(--line)}
+.row-q:last-child{border-bottom:none}
+.row-q .n{font-weight:800;color:var(--indigo);padding-top:6px}
+.ex-tag{font-size:12px;color:var(--muted);font-weight:600}
+.tf{display:flex;gap:6px}
+.tf label{cursor:pointer}
+.tf input{display:none}
+.tf span{display:inline-block;min-width:40px;text-align:center;padding:6px 10px;border-radius:10px;border:1.5px solid var(--line);font-weight:700;transition:.15s}
+.tf input:checked + span{background:var(--ink);color:#fff;border-color:var(--ink)}
+.tf.ok span{border-color:var(--leaf)} .tf.bad span{border-color:var(--red)}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border:1.5px solid var(--line);border-radius:12px;margin:6px 0;cursor:pointer;transition:.15s;background:#fff}
+.opt:hover{border-color:#b3c3ef}
+.opt input{margin-top:5px;accent-color:var(--indigo)}
+.opt.ok{border-color:var(--leaf);background:var(--leaf-l)}
+.opt.bad{border-color:var(--red);background:var(--red-l)}
+.task-box{background:linear-gradient(135deg,#fff8ef,#fff);border:1px solid #ffd9b8;border-radius:14px;padding:14px 18px;margin:6px 0 10px}
+.task-box p{margin:6px 0}
+.task-box .lbl{font-size:12px;font-weight:800;color:var(--coral);letter-spacing:.06em;text-transform:uppercase}
+.timers{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
+.timer{display:flex;align-items:center;gap:10px;background:#f4f8fb;border:1px solid var(--line);border-radius:14px;padding:8px 12px}
+.timer .tv{font-family:"Fraunces",serif;font-size:24px;font-weight:800;min-width:72px;font-variant-numeric:tabular-nums}
+.timer.run{border-color:var(--teal);background:var(--teal-l)}
+.timer.end .tv{color:var(--red)}
+.para-card{padding:12px 14px;border-radius:12px;background:#fafcfd;border:1px solid var(--line);margin:8px 0}
+.para-card .pn{display:inline-block;font-size:12px;font-weight:800;background:var(--ink);color:#fff;border-radius:6px;padding:1px 8px;margin-right:6px}
+.para-card .pl{font-size:12px;font-weight:800;color:var(--indigo);text-transform:uppercase;letter-spacing:.05em}
+.match-row{display:flex;gap:10px;align-items:center;margin-top:8px;flex-wrap:wrap}
+.match-row select{width:auto;min-width:150px}
+.wc{font-size:14px;font-weight:700;padding:5px 10px;border-radius:99px;background:#f1f5f8}
+.wc.okc{background:var(--leaf-l);color:var(--leaf)}
+.plan-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.model-essay p{margin:8px 0}
+.model-essay .lk{font-weight:700;color:var(--violet)}
+.model-essay .rc{text-decoration:underline;text-decoration-color:var(--coral);text-decoration-thickness:2px;text-underline-offset:3px}
+.starters{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0}
+.starters .chip{font-size:13px;padding:4px 10px;font-style:italic}
+.selfcheck{margin-top:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.selfcheck ul{list-style:none;margin:6px 0 0;padding:0}
+.selfcheck li{padding:5px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.selfcheck li:last-child{border-bottom:none}
+
+/* highlight widget */
+.hl-w{line-height:2.1;font-size:16.5px;padding:10px 14px;border-radius:12px;background:#fafcfd;border:1px solid var(--line);user-select:none}
+.hl-w p{margin:0 0 10px}
+.hl-w .w{cursor:pointer;padding:2px 3px;border-radius:5px;transition:.12s}
+.hl-w .w:hover{background:#fff4c9}
+.hl-w .w.hl{background:#ffe27a}
+.hl-w .w.fixed{cursor:default;background:#ffe27a;text-decoration:underline}
+.hl-w .w.kshow{box-shadow:inset 0 -3px 0 var(--leaf)}
+.hl-w .w.miss{outline:2px dashed var(--red)}
+.hl-w .w.wrong{outline:2px solid var(--red)}
+.hl-w .w.good{background:var(--leaf-l);box-shadow:inset 0 -3px 0 var(--leaf)}
+
+/* word stress */
+.syls{display:flex;gap:4px;flex-wrap:wrap}
+.syl{border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:5px 12px;font-weight:600;cursor:pointer;transition:.15s;font-size:15px}
+.syl:hover{border-color:var(--indigo)}
+.syl.on{background:var(--indigo);color:#fff;border-color:var(--indigo);transform:translateY(-2px);font-weight:800}
+.syl.ok{background:var(--leaf);border-color:var(--leaf);color:#fff}
+.syl.bad{background:var(--red);border-color:var(--red);color:#fff}
+.syl.ans{outline:2px dashed var(--leaf)}
+
+/* speak & check */
+.spk-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:10px 0;border-bottom:1px dashed var(--line)}
+.spk-row:last-child{border-bottom:none}
+.spk-txt{font-weight:700;font-size:17px;flex:1 1 220px}
+.spk-txt small{display:block;font-family:var(--ipa);font-weight:500;color:var(--teal-d);font-size:14px}
+.btn-asr{display:inline-flex;align-items:center;gap:6px;border-radius:99px;border:1px solid #cfd3f6;background:var(--violet-l);color:var(--indigo);padding:7px 13px;font-size:14px;font-weight:700;cursor:pointer}
+.btn-asr.listening{background:var(--indigo);color:#fff;animation:pulseT 1s infinite}
+.spk-res{font-size:14px;flex-basis:100%;padding-left:2px}
+.spk-res.ok{color:var(--leaf)}.spk-res.bad{color:var(--red)}
+
+/* VOCAB */
+.vtools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:8px 0 6px}
+.vsearch{flex:1 1 240px;position:relative}
+.vsearch input{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:11px 14px 11px 40px;background:#fff;outline:none}
+.vsearch input:focus{border-color:var(--teal)}
+.vsearch svg{position:absolute;left:13px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:var(--muted)}
+.toggle{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;cursor:pointer;background:#fff;border:1px solid var(--line);padding:9px 14px;border-radius:14px}
+.toggle input{accent-color:var(--coral);width:16px;height:16px}
+.vcats{display:flex;gap:6px;overflow-x:auto;padding:4px 0 10px;scrollbar-width:thin}
+.vcats .chip{flex:0 0 auto}
+.vcount{color:var(--muted);font-size:14px;margin:0 0 10px}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:16px}
+.vcard{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px 16px 14px;box-shadow:var(--shadow-s);display:flex;flex-direction:column;gap:8px;position:relative;transition:.2s}
+.vcard:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.vcard::before{content:"";position:absolute;left:0;top:16px;bottom:16px;width:4px;border-radius:0 4px 4px 0;background:var(--cc,var(--teal))}
+.vtop{display:flex;align-items:flex-start;gap:8px}
+.vword{font-family:"Fraunces",serif;font-size:23px;font-weight:800;line-height:1.15;margin:0;word-break:break-word}
+.vpos{font-size:12px;font-weight:700;color:var(--ink2);background:#eef3f6;border-radius:7px;padding:2px 8px;display:inline-block;margin-top:5px}
+.star{margin-left:auto;background:none;border:none;font-size:20px;cursor:pointer;color:#c5d2db;padding:0 2px;line-height:1}
+.star.on{color:var(--sun)}
+.vipa{font-family:var(--ipa);color:var(--teal-d);font-size:16px}
+.vacts{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.vsep{width:1px;height:22px;background:var(--line);margin:0 2px}
+.vvi{font-weight:700;color:var(--coral);font-size:15.5px}
+.vtags{display:flex;gap:4px;flex-wrap:wrap}
+.tg{font-size:11px;font-weight:700;padding:2px 7px;border-radius:6px;background:#f1f5f8;color:var(--ink2)}
+.tg-S{background:#e6f4ff;color:#1f6fb2}.tg-W{background:#fff0e6;color:#c25a12}.tg-R{background:var(--violet-l);color:var(--indigo)}
+.senses{margin:0;padding-left:20px;font-size:14.5px}
+.senses li{margin:6px 0 8px}
+.senses li::marker{color:var(--teal);font-weight:800}
+.def{font-weight:500}
+.vi-s{color:#b4532f;font-size:14px}
+.exs{display:flex;gap:7px;align-items:flex-start;margin-top:4px;color:var(--ink2);font-style:italic}
+.exs b{font-style:normal;color:var(--ink);background:#fff3c4;border-radius:4px;padding:0 2px}
+.col{display:flex;flex-wrap:wrap;gap:4px;font-size:12.5px}
+.col span{background:var(--teal-l);color:var(--teal-d);border-radius:6px;padding:2px 7px}
+.vnote{font-size:13px;background:var(--sun-l);border-radius:8px;padding:5px 9px;color:#7a5600}
+.vgrid.hide-mean .vvi,.vgrid.hide-mean .senses,.vgrid.hide-mean .vnote{filter:blur(6px);cursor:pointer;user-select:none}
+.vgrid.hide-mean .vcard.reveal .vvi,.vgrid.hide-mean .vcard.reveal .senses,.vgrid.hide-mean .vcard.reveal .vnote{filter:none}
+.wordbank{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}
+.wordbank span{padding:5px 12px;border-radius:99px;background:var(--violet-l);color:var(--violet);font-weight:600;font-size:14px}
+
+/* submit */
+.submit-bar{margin:26px 0 8px;padding:20px;border-radius:var(--r);background:linear-gradient(135deg,var(--ink),#2b2a86);color:#fff;display:flex;gap:14px;align-items:center;flex-wrap:wrap;box-shadow:var(--shadow)}
+.submit-bar .txt{flex:1 1 260px}
+.submit-bar .txt b{font-size:17px;display:block}
+.submit-bar .txt small{opacity:.8}
+.submit-bar .status{font-size:14px;font-weight:600;color:#9ff0c5}
+
+/* toast */
+.toasts{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:999;display:flex;flex-direction:column;gap:8px;align-items:center;pointer-events:none}
+.toast{background:var(--ink);color:#fff;padding:11px 18px;border-radius:14px;box-shadow:var(--shadow);font-weight:500;font-size:15px;animation:tin .3s ease;max-width:90vw}
+.toast.ok{background:var(--leaf)}.toast.err{background:var(--red)}
+@keyframes tin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+.fab{position:fixed;right:18px;bottom:18px;z-index:80;border:none;border-radius:99px;padding:13px 18px;background:var(--coral);color:#fff;font-weight:700;box-shadow:0 12px 26px -10px rgba(255,122,89,.8);cursor:pointer;display:flex;gap:8px;align-items:center}
+.fab:hover{background:#ec6040}
+.modal{position:fixed;inset:0;background:rgba(15,42,58,.5);z-index:200;display:none;place-items:center;padding:16px;backdrop-filter:blur(3px)}
+.modal.open{display:grid}
+.modal-c{background:#fff;border-radius:22px;padding:22px;max-width:620px;width:100%;box-shadow:var(--shadow);max-height:90vh;overflow:auto}
+.pbar{height:6px;border-radius:99px;background:#eef2f6;margin-top:4px;overflow:hidden}
+.pbar i{display:block;height:100%;background:linear-gradient(90deg,var(--teal),var(--leaf))}
+.all-bar{background:linear-gradient(135deg,var(--coral),#ff9a6b)}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:30px 16px 60px}
+@media (max-width:640px){
+  .fab span{display:none}
+  .hero{padding:28px 16px 60px}
+  .card,.theory{padding:16px}
+  .ex-h,.ex-b,.ex-f{padding-left:14px;padding-right:14px}
+  .key{margin:0 14px 14px}
+  .vgrid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-in">
+    <span class="kicker">✈️ Complete IELTS Bands 4–5 · Unit 8 · Workbook</span><span class="hw-badge">🏠 Homework</span>
+    <h1>Tourism &amp; Travel</h1>
+    <p class="sub">Bài tập về nhà: Vocabulary · Writing Task 2 · Relative pronouns · Spelling. Ôn lại lý thuyết trên lớp, luyện phát âm và nộp bài trực tuyến.</p>
+    <div class="student">
+      <label>👤 <input id="studentName" placeholder="Nhập họ tên của em trước khi làm bài…" autocomplete="name"></label>
+      <select id="accent" title="Giọng đọc"><option value="en-GB">🇬🇧 British voice</option><option value="en-US">🇺🇸 American voice</option></select>
+      <select id="rate" title="Tốc độ đọc"><option value="0.9">🔊 Bình thường</option><option value="0.7">🐢 Chậm</option><option value="1.05">🐇 Nhanh</option></select>
+      <div class="prog">📨 Đã nộp: <b id="progN">0</b>/5 phần</div>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 46" preserveAspectRatio="none"><path fill="#f3f6fb" d="M0,30 C240,0 480,46 720,26 C960,6 1200,40 1440,18 L1440,46 L0,46 Z"/></svg>
+</header>
+
+<nav class="tabs"><div class="tabs-in" id="tabs">
+  <button class="tab-btn active" data-tab="overview">🧭 Tổng quan</button>
+  <button class="tab-btn" data-tab="vocab">📚 Từ vựng</button>
+  <button class="tab-btn" data-tab="practice" data-sec="vocab">🎯 Luyện từ vựng <i class="dot"></i></button>
+  <button class="tab-btn" data-tab="writing" data-sec="writing essay">✍️ Writing <i class="dot"></i></button>
+  <button class="tab-btn" data-tab="grammar" data-sec="grammar">🧩 Grammar <i class="dot"></i></button>
+  <button class="tab-btn" data-tab="spelling" data-sec="spelling">🔤 Spelling <i class="dot"></i></button>
+</div></nav>
+
+<main>
+<!-- ================= OVERVIEW ================= -->
+<section class="tab active" id="tab-overview">
+  <div class="sec-title"><span class="pill">Homework · Unit 8</span><h2>Bài tập về nhà của em</h2><p>Nhấn vào từng nhiệm vụ để bắt đầu. Làm xong phần nào thì nộp phần đó.</p></div>
+  <div class="task-list" id="taskList">
+    <div class="task" data-go="vocab"><span class="ic">📚</span><div><b>1. Học từ vựng</b><small>Nghe · ghi âm · so sánh giọng mẫu</small></div><span class="st">Tự học</span></div>
+    <div class="task" data-go="practice" data-task="vocab"><span class="ic">🎯</span><div><b>2. Luyện từ vựng</b><small>8 bài: nghĩa, trọng âm, chính tả, phát âm…</small></div><span class="st">Chưa nộp</span></div>
+    <div class="task" data-go="writing" data-task="writing"><span class="ic">🔍</span><div><b>3. Writing Ex 1–4</b><small>Phân tích đề &amp; bài mẫu</small></div><span class="st">Chưa nộp</span></div>
+    <div class="task" data-go="writing" data-task="essay"><span class="ic">✍️</span><div><b>4. Writing Ex 5 · Essay</b><small>Viết bài 250+ từ (40 phút)</small></div><span class="st">Chưa nộp</span></div>
+    <div class="task" data-go="grammar" data-task="grammar"><span class="ic">🧩</span><div><b>5. Grammar</b><small>Relative pronouns · Ex 1–3</small></div><span class="st">Chưa nộp</span></div>
+    <div class="task" data-go="spelling" data-task="spelling"><span class="ic">🔤</span><div><b>6. Spelling</b><small>Tìm &amp; sửa 10 lỗi chính tả</small></div><span class="st">Chưa nộp</span></div>
+  </div>
+
+  <div class="submit-bar all-bar"><div class="txt"><b>📨 Nộp toàn bộ bài (5 phần) trong một lần</b><small>Gửi tất cả bài làm và điểm tự động vào một email cho cô. Em cũng có thể nộp từng phần ở cuối mỗi thẻ.</small><div class="status" id="saStatus" style="color:#fff"></div></div><button class="btn dark" data-submit-all style="background:var(--ink)">Nộp toàn bộ bài</button></div>
+
+  <h3 class="part">Ôn lại bài trên lớp</h3>
+  <div class="grid3">
+    <div class="recap" style="--cc:var(--teal)"><h5>🎤 Speaking Part 1 · A·R·E</h5><p><b>A</b>nswer → <b>R</b>eason → <b>E</b>xample. Dùng <i>Let me think… / What else?</i> để không bị “đứng hình”.</p></div>
+    <div class="recap" style="--cc:var(--coral)"><h5>🎨 Fact &amp; Opinion adjectives</h5><p><b>Opinion</b> đứng trước <b>Fact</b>: <i>an impressive, modern hotel · a peaceful, rural landscape</i>.</p></div>
+    <div class="recap" style="--cc:var(--violet)"><h5>🗣️ Chunking</h5><p>Ngắt ở dấu câu, trước <i>because/and/which/who</i>. Không ngắt giữa <i>a / holiday</i>, <i>on the / river</i>.</p></div>
+    <div class="recap" style="--cc:var(--indigo)"><h5>✍️ Writing Task 2 · hai câu hỏi</h5><p>Trả lời <b>cả hai</b> câu hỏi · Intro → Body 1 → Body 2 → Conclusion. Kết bài <b>liên kết các ý</b>, không thêm ý mới.</p></div>
+    <div class="recap" style="--cc:var(--leaf)"><h5>🧩 who · which · that · where</h5><p>Không được bỏ đại từ quan hệ khi nó là <b>chủ ngữ</b>: <i>People <b>who</b> travel…</i></p></div>
+    <div class="recap" style="--cc:var(--sun)"><h5>🔤 Spelling</h5><p>fina<b>ll</b>y · unfortunat<b>e</b>ly · now<b>a</b>days · alth<b>ough</b> · there<b>fore</b> · conclu<b>s</b>ion</p></div>
+  </div>
+
+  <h3 class="part">Cách dùng trang này</h3>
+  <div class="card">
+    <ol style="margin:0;padding-left:20px">
+      <li>Nhập <b>họ tên</b> ở đầu trang (bắt buộc khi nộp bài).</li>
+      <li>Ở thẻ từ vựng: nhấn <b>🔊</b> nghe, <b>🐢</b> nghe chậm, <b>🎙️</b> ghi âm, <b>▶️</b> nghe lại, <b>⇄</b> nghe giọng mẫu rồi giọng em liền nhau để so sánh.</li>
+      <li>Làm bài → nhấn <b>✔ Kiểm tra</b> → sửa lỗi → <b>👁 Xem đáp án</b> nếu cần.</li>
+      <li>Cuối mỗi phần nhấn <b>📨 Nộp bài phần này</b>. Bài làm và điểm tự động sẽ gửi tới email của cô.</li>
+    </ol>
+    <p class="tip" style="margin-bottom:0"><b>Lưu ý:</b> Bài làm tự lưu trên máy em, tải lại trang không mất. Nên dùng <b>Chrome</b> hoặc <b>Edge</b> để ghi âm và chấm phát âm tốt nhất.</p>
+  </div>
+</section>
+
+<!-- ================= VOCAB ================= -->
+<section class="tab" id="tab-vocab">
+  <div class="sec-title"><span class="pill">Vocabulary bank</span><h2>Từ vựng Unit 8 · Homework</h2><p>Phiên âm IPA (Anh-Anh) · định nghĩa theo Oxford Learner’s Dictionaries · nghĩa tiếng Việt · ví dụ cho từng nghĩa</p></div>
+  <div class="theory">
+    <h4>💡 Cách học từ vựng hiệu quả</h4>
+    <ol>
+      <li>Nhấn <b>🔊</b> để nghe, chú ý <b>trọng âm</b> (dấu <span class="vipa">ˈ</span> đứng trước âm tiết được nhấn mạnh).</li>
+      <li>Nhấn <b>🎙️</b>, đọc to từ đó, nhấn lần nữa để dừng. Nhấn <b>▶️</b> nghe lại, nhấn <b>⇄</b> để nghe <i>giọng mẫu → giọng em</i> liền nhau.</li>
+      <li>Từ có <b>nhiều nghĩa</b> được đánh số 1, 2, 3… Đọc kỹ ví dụ của từng nghĩa.</li>
+      <li>Bật <b>“Ẩn nghĩa”</b> để tự kiểm tra, nhấn <b>★</b> để đánh dấu từ khó rồi lọc <b>★ Starred</b> để ôn.</li>
+      <li>Nhãn <span class="tg tg-R">Ôn tập</span> = từ đã học trên lớp · <span class="tg tg-W">Writing</span> <span class="tg tg-S">Speaking</span> = nên dùng ở phần thi nào.</li>
+    </ol>
+  </div>
+  <div class="vtools">
+    <div class="vsearch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="vSearch" placeholder="Tìm từ, nghĩa tiếng Việt…"></div>
+    <label class="toggle"><input type="checkbox" id="vHide"> 🙈 Ẩn nghĩa (tự kiểm tra)</label>
+  </div>
+  <div class="vcats" id="vCats"></div>
+  <p class="vcount" id="vCount"></p>
+  <div class="vgrid" id="vGrid"></div>
+  <p class="tip" style="margin-top:20px"><b>Học xong?</b> Chuyển sang thẻ <b>🎯 Luyện từ vựng</b> để làm bài tập và nộp bài.</p>
+</section>
+
+<!-- ================= PRACTICE ================= -->
+<section class="tab" id="tab-practice">
+  <div class="sec-title"><span class="pill">Vocabulary practice</span><h2>Luyện từ vựng</h2><p>8 bài luyện: nghĩa · nhiều nghĩa · trọng âm · chính tả · điền từ · collocation · phát âm · viết câu</p></div>
+  <div id="mount-practice"></div>
+</section>
+
+<!-- ================= WRITING ================= -->
+<section class="tab" id="tab-writing">
+  <div class="sec-title"><span class="pill">Workbook · Writing Task 2</span><h2>Writing Task 2</h2><p>Essays with two questions · Analysing a sample answer · Writing your essay</p></div>
+  <div class="theory">
+    <h4>📘 Ôn lại: Writing Task 2 dạng “hai câu hỏi” <span class="recap-tag">TRÊN LỚP</span></h4>
+    <ul>
+      <li>Thời gian <b>40 phút</b> · ít nhất <b>250 từ</b> (viết nhiều hơn 250 từ thì không sao).</li>
+      <li>Đề có <b>2 câu hỏi</b> → trả lời <b>CẢ HAI</b>. “How true is this statement?” = em đồng ý đến mức nào?</li>
+      <li>Được dùng <b>trải nghiệm bản thân</b> làm ví dụ, nhưng <b>không</b> viết cả bài kể về một chuyến đi.</li>
+    </ul>
+    <table class="tbl">
+      <tr><th>Đoạn</th><th>Nội dung</th></tr>
+      <tr><td><b>Introduction</b></td><td>Viết lại đề bằng từ của mình + nêu ngắn gọn quan điểm</td></tr>
+      <tr><td><b>Body 1</b></td><td>Trả lời <b>câu hỏi 1</b>: topic sentence → giải thích → ví dụ</td></tr>
+      <tr><td><b>Body 2</b></td><td>Trả lời <b>câu hỏi 2</b></td></tr>
+      <tr><td><b>Conclusion</b></td><td>Tóm tắt, <b>liên kết các ý</b>, quan điểm / lời khuyên. <b>Không</b> đưa ý mới.</td></tr>
+    </table>
+    <div class="grid2">
+      <div class="idea"><h5>✅ Kết bài tốt có thể gồm</h5><ul><li>a summary of the arguments (tóm tắt lập luận)</li><li>the writer’s view (quan điểm người viết)</li><li>concluding words (<i>In conclusion, Therefore…</i>)</li><li>a recommendation (lời khuyên)</li></ul></div>
+      <div class="idea"><h5>❌ Kết bài KHÔNG nên</h5><ul><li>đưa ra <b>ý mới</b> (<i>Another reason is…</i>)</li><li>đi <b>ngược</b> với nội dung thân bài</li><li>chép lại nguyên văn các câu trong bài</li></ul></div>
+    </div>
+  </div>
+  <div class="theory">
+    <h4>🧠 Ôn lại: phát triển đoạn thân bài P·E·E·L <span class="recap-tag">TRÊN LỚP</span></h4>
+    <div class="legend"><span style="background:#dff4f6">Point</span><span style="background:#fff1d6">Explain</span><span style="background:#ffe4dc">Example</span><span style="background:#e9e6fd">Link</span></div>
+    <p class="peel model" style="line-height:1.9"><span class="p">On the other hand, visiting a country gives us first-hand experience that a screen cannot give.</span> <span class="e">We can smell, taste and hear things, and we can talk to local people.</span> <span class="x">For example, when I visited Huế, a local guide told me stories about the citadel which I had never heard on TV.</span> <span class="l">As a result, I understood the culture much better.</span></p>
+  </div>
+  <div id="mount-writing"></div>
+</section>
+
+<!-- ================= GRAMMAR ================= -->
+<section class="tab" id="tab-grammar">
+  <div class="sec-title"><span class="pill">Workbook · Grammar</span><h2>Relative pronouns</h2><p>who · which · that · where</p></div>
+  <div class="theory">
+    <h4>📘 Ôn lại: mệnh đề quan hệ <span class="recap-tag">TRÊN LỚP</span></h4>
+    <div class="model"><p>I’m staying in a <span class="kw">hotel</span> <span class="op">which</span> <u>is full of tourists</u>. <small style="color:var(--muted)">(noun → relative pronoun → phrase)</small></p></div>
+    <table class="tbl">
+      <tr><th>Đại từ</th><th>Dùng cho</th><th>Ví dụ</th></tr>
+      <tr><td><b>who</b></td><td>người</td><td>There’s a man in my town <b>who</b> can remember everyone’s name.</td></tr>
+      <tr><td><b>which</b></td><td>vật, con vật</td><td>There’s a tortoise in the zoo <b>which</b> is over 150 years old.</td></tr>
+      <tr><td><b>that</b></td><td>người hoặc vật (mệnh đề <i>không</i> có dấu phẩy)</td><td>Football is a sport <b>that</b> is played all over the world.</td></tr>
+      <tr><td><b>where</b></td><td>nơi chốn (= in/at which)</td><td>The Angry Olive is a restaurant <b>where</b> you can eat for less than £10.</td></tr>
+    </table>
+    <div class="warn"><b>⚠️ Khi nối hai câu, bỏ từ thừa:</b><br>
+      Football is a popular sport. <s>It</s> is played all over the world. → Football is a popular sport <b>that</b> is played…<br>
+      … a tourist office. You can get information <s>there</s>. → … a tourist office <b>where</b> you can get information.</div>
+    <div class="grid2">
+      <div class="idea" style="border-color:#bfe8d1;background:var(--leaf-l)"><h5>✅ ĐƯỢC bỏ đại từ quan hệ</h5><p style="margin:0;font-size:15px">khi nó là <b>TÂN NGỮ</b>: ngay sau nó là một <b>chủ ngữ</b> (I, you, we, he, the man…).<br><i>The man <s>who</s> <u>we</u> met last night…</i><br><i>The book <s>that</s> <u>you</u> lent me…</i></p></div>
+      <div class="idea" style="border-color:#f8c9ca;background:var(--red-l)"><h5>❌ KHÔNG được bỏ</h5><p style="margin:0;font-size:15px">khi nó là <b>CHỦ NGỮ</b>: ngay sau nó là một <b>động từ</b>.<br><i>The woman <b>who</b> <u>runs</u> the office…</i><br><i>People <b>who</b> <u>have</u> never been abroad…</i></p></div>
+    </div>
+    <p class="tip"><b>Mẹo kiểm tra nhanh:</b> che đại từ quan hệ đi. Nếu câu vẫn đúng ngữ pháp → được bỏ. Nếu thiếu chủ ngữ → phải giữ.</p>
+  </div>
+  <div id="mount-grammar"></div>
+</section>
+
+<!-- ================= SPELLING ================= -->
+<section class="tab" id="tab-spelling">
+  <div class="sec-title"><span class="pill">Workbook · Spelling</span><h2>Spelling · Introductory &amp; linking phrases</h2><p>Những từ nối thí sinh IELTS hay viết sai</p></div>
+  <div class="theory">
+    <h4>📘 Ôn lại: quy tắc thêm -ly <span class="recap-tag">TRÊN LỚP</span></h4>
+    <table class="tbl">
+      <tr><th>Quy tắc</th><th>Ví dụ</th></tr>
+      <tr><td>Tính từ + <b>-ly</b> (giữ nguyên chữ cuối)</td><td>final → fina<b>lly</b> · unfortunate → unfortunate<b>ly</b> · consequent → consequent<b>ly</b></td></tr>
+      <tr><td>Tận cùng <b>-y</b> → <b>-ily</b></td><td>happy → happ<b>ily</b> · easy → eas<b>ily</b></td></tr>
+      <tr><td>Tận cùng <b>-le</b> → bỏ e, thêm <b>-y</b></td><td>possible → possib<b>ly</b> · simple → simp<b>ly</b></td></tr>
+      <tr><td>Tận cùng <b>-ic</b> → <b>-ically</b></td><td>basic → bas<b>ically</b></td></tr>
+    </table>
+    <p class="tip"><b>Dễ nhầm:</b> <i>sometimes</i> (đôi khi) ≠ <i>sometime</i> (một lúc nào đó) · <i>although</i> (không có <b>t</b> ở cuối) · <i>nowadays</i> (có chữ <b>a</b> ở giữa) · <i>opinion</i> (một chữ <b>p</b>) · <i>problem</i> (<b>-lem</b>) · <i>century</i> (<b>-tury</b>).</p>
+  </div>
+  <div id="mount-spelling"></div>
+</section>
+</main>
+
+<button class="fab" data-submit-all title="Nộp toàn bộ bài">📨 <span>Nộp toàn bộ bài</span></button>
+<div class="modal" id="saModal"><div class="modal-c">
+  <h3 style="margin:0 0 4px">📨 Nộp toàn bộ bài</h3>
+  <p style="margin:0 0 8px;color:var(--muted);font-size:14px">Kiểm tra lại tình trạng bài làm trước khi gửi cho cô:</p>
+  <div id="saBody"></div>
+  <div style="display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap;margin-top:12px">
+    <button class="btn ghost" id="saClose">Quay lại làm tiếp</button>
+    <button class="btn coral" id="saGo">✅ Nộp toàn bộ</button>
+  </div>
+</div></div>
+<div class="toasts" id="toasts"></div>
+<footer>IELTS 4.0–5.0 · Unit 8 · Tourism &amp; Travel · Homework by Ms Mai</footer>
+
+<script>
+// ===================== VOCABULARY DATA =====================
+// V(word, ipa, pos, category, vi, tags, senses[[def, vi, [examples]]], collocations, note)
+// tags: W = Writing · S = Speaking · R = ôn tập từ trên lớp
+const VOCAB = [];
+function V(w, ipa, pos, cat, vi, tags, s, col, note){ VOCAB.push({w, ipa, pos, cat, vi, tags, s, col: col || [], note: note || ""}); }
+
+/* ---------- 1. TRAVEL & CULTURE ---------- */
+V("appreciate","/əˈpriːʃieɪt/","verb","cul","trân trọng; hiểu rõ; biết ơn","W S",[
+ ["to recognize the good qualities of somebody/something","đánh giá cao, trân trọng, thưởng thức",["Travel helps us to appreciate other cultures.","You can't fully appreciate Vietnamese food until you eat it in Vietnam."]],
+ ["to understand that a situation is serious; to understand that something is true","hiểu rõ, nhận thức được",["I don't think you appreciate how difficult it is to travel alone."]],
+ ["to be grateful for something that somebody has done","biết ơn, cảm kích",["I really appreciate your help with my homework."]]
+],["appreciate other cultures","fully appreciate","really appreciate"],"Noun: appreciation /əˌpriːʃiˈeɪʃn/ → a greater appreciation of other cultures");
+V("culture","/ˈkʌltʃə(r)/","noun","cul","văn hóa; nền văn hóa","W S",[
+ ["the customs and beliefs, art, way of life and social organization of a particular country or group","văn hóa (phong tục, lối sống của một nước/nhóm)",["Travelling helps young people learn about the culture of other countries."]],
+ ["a country, group, etc. with its own beliefs, etc.","một nền văn hóa, một cộng đồng văn hóa",["The festival brings together people from many different cultures."]],
+ ["music, literature, painting, etc. regarded as a group","văn hóa nghệ thuật",["Hà Nội is a centre of art and culture."]]
+],["local culture","foreign cultures","experience a culture"]);
+V("cultural","/ˈkʌltʃərəl/","adj","cul","thuộc văn hóa","W",[
+ ["connected with the culture of a particular society or group, its customs, beliefs, etc.","thuộc về văn hóa (phong tục, niềm tin)",["There are many cultural differences between Vietnam and Germany.","A place can lose its unique cultural identity."]],
+ ["connected with art, literature, music, etc.","thuộc văn hóa nghệ thuật",["Hà Nội has a rich cultural life, with theatres and museums."]]
+],["cultural identity","cultural differences","cultural heritage"]);
+V("overseas","/ˌəʊvəˈsiːz/","adj · adverb","cul","(ở/ra) nước ngoài","W",[
+ ["(adj) connected with foreign countries, especially those separated from your country by the sea or ocean","thuộc nước ngoài, hải ngoại",["Mass tourism made overseas travel available to everyone.","The hotel is full of overseas visitors."]],
+ ["(adverb) to or in a foreign country, especially those separated from your country by the sea or ocean","ra nước ngoài, ở nước ngoài",["More and more students choose to study overseas."]]
+],["overseas travel","overseas visitors","go overseas"]);
+V("abroad","/əˈbrɔːd/","adverb","cul","ở/ra nước ngoài","W S R",[
+ ["in or to a foreign country","ở nước ngoài, ra nước ngoài",["Many people go abroad just to get a suntan.","I know of several people who have never been abroad."]],
+ ["(formal) being felt or talked about by a lot of people","(tin đồn) lan truyền",["There is a rumour abroad that the old market will close."]]
+],["go abroad","travel abroad","study abroad"],"✗ go to abroad → ✓ go abroad");
+V("mass tourism","/ˌmæs ˈtʊərɪzəm/","noun","cul","du lịch đại trà","W R",[
+ ["tourism involving very large numbers of people","du lịch đại trà (rất đông người)",["Before mass tourism, few people travelled to other countries.","I believe that mass tourism is not such a good thing."]]
+],[],"mass (adj) = ảnh hưởng tới số đông: mass media, mass production");
+V("ignorant","/ˈɪɡnərənt/","adj","cul","thiếu hiểu biết; thô lỗ","W",[
+ ["not having or showing much knowledge or information about things; not educated","thiếu hiểu biết, không biết về",["People were rather ignorant of the world beyond their homes.","I was completely ignorant about Japanese culture before my trip."]],
+ ["(informal) having very bad manners","thô lỗ, bất lịch sự",["Some tourists are so ignorant – they shout at the waiters."]]
+],["ignorant of/about something"],"Noun: ignorance /ˈɪɡnərəns/");
+V("prospect","/ˈprɒspekt/","noun","cul","viễn cảnh; khả năng; triển vọng","W",[
+ ["the possibility that something will happen","khả năng (điều gì) xảy ra",["There is little prospect of the weather improving this week."]],
+ ["an idea of what might or will happen in the future","viễn cảnh, ý nghĩ về điều sắp xảy ra",["They found the thought of experiencing the culture a frightening prospect.","Living in a new country is an exciting prospect."]],
+ ["(prospects) the chances of being successful","triển vọng (thành công, nghề nghiệp)",["Speaking English well improves your job prospects."]]
+],["a frightening/exciting prospect","job prospects"]);
+V("frightening","/ˈfraɪtnɪŋ/","adj","cul","đáng sợ","W S",[
+ ["making you feel afraid or nervous","đáng sợ, làm lo sợ",["Travelling alone in a strange country can be frightening.","For some people, unfamiliar food is a frightening prospect."]]
+],["a frightening experience"],"frightening (gây sợ) ≠ frightened (cảm thấy sợ)");
+V("unfamiliar","/ˌʌnfəˈmɪliə(r)/","adj","cul","lạ, không quen","W",[
+ ["that you do not know or recognize","lạ lẫm, chưa từng biết",["Some tourists do not want to experience anything that is unfamiliar.","We walked through unfamiliar streets."]],
+ ["(unfamiliar with) not having any knowledge or experience of something","không quen thuộc với, chưa biết về",["Many visitors are unfamiliar with local customs."]]
+],["unfamiliar with something","unfamiliar food"],"Opposite: familiar");
+V("way of life","/ˌweɪ əv ˈlaɪf/","noun","cul","lối sống","W S",[
+ ["the typical pattern of behaviour of a person or group","lối sống, cách sống",["They show little interest in the local people or their way of life.","Tourism can change the traditional way of life in a village."]]
+],["a traditional way of life"]);
+V("community","/kəˈmjuːnəti/","noun","cul","cộng đồng","W",[
+ ["all the people who live in a particular area, country, etc. when talked about as a group","cộng đồng (dân cư một khu vực)",["We need to leave our hotel and go into the community.","Tourism should benefit the local community."]],
+ ["a group of people who share the same religion, race, job, etc.","cộng đồng (nhóm có cùng đặc điểm)",["The business community supports the new airport."]],
+ ["the feeling of sharing things and belonging to a group in the place where you live","tinh thần cộng đồng, sự gắn kết",["There is a strong sense of community in my village."]]
+],["the local community","a sense of community"]);
+V("local","/ˈləʊkl/","adj · noun","cul","thuộc địa phương; người dân địa phương","W S R",[
+ ["(adj) belonging to or connected with the particular place or area that you are talking about or with the place where you live","thuộc địa phương",["Always try the local food when you travel.","Small, independent businesses create jobs for local people."]],
+ ["(noun, usually plural) a person who lives in a particular place or district","người dân địa phương",["The locals were very friendly and showed us the way."]]
+],["local people","local culture","local businesses"]);
+V("explore","/ɪkˈsplɔː(r)/","verb","cul","khám phá; tìm hiểu kỹ","W S R",[
+ ["to travel to or around an area or a country in order to learn about it","khám phá (một vùng đất)",["Most tourists rarely explore the countryside.","We rented bicycles to explore the old town."]],
+ ["to examine something completely or carefully in order to find out more about it","xem xét kỹ, tìm hiểu sâu",["This essay explores whether travel helps us appreciate other cultures."]]
+],["explore the area","go out and explore"]);
+V("immerse yourself in","/ɪˈmɜːs jɔːself ɪn/","verb","cul","hòa mình, đắm mình vào","W S",[
+ ["to become or make somebody completely involved in something","hòa mình, đắm chìm vào (một hoạt động, nền văn hóa)",["The best way to learn about a culture is to immerse yourself in it.","She immersed herself in the local language for six months."]],
+ ["(immerse something) to put something into a liquid so that it is completely covered","nhúng ngập (vào chất lỏng)",["Immerse the noodles in boiling water for two minutes."]]
+],["immerse yourself in a culture/language"]);
+V("interact","/ˌɪntərˈækt/","verb","cul","giao tiếp, tương tác","W R",[
+ ["to communicate with somebody, especially while you work, play or spend time with them","giao tiếp, tương tác",["Backpackers often interact with local people in markets and cafés.","You cannot interact with people on a TV screen."]]
+],["interact with somebody"]);
+V("broaden your horizons","/ˈbrɔːdn jɔː həˈraɪznz/","idiom","cul","mở rộng tầm hiểu biết","W S R",[
+ ["to increase the range of your knowledge, understanding or experience","mở rộng tầm nhìn, hiểu biết",["Travelling abroad helps young people broaden their horizons.","Documentaries can also broaden our horizons."]]
+]);
+V("first-hand","/ˌfɜːst ˈhænd/","adj · adverb","cul","trực tiếp, tận mắt","W",[
+ ["gained or learnt directly, rather than from other people or from books","(có được) trực tiếp, tận mắt chứng kiến",["Visiting a country gives you first-hand experience of its culture.","I saw the damage to the coral reef first-hand."]]
+],["first-hand experience","first-hand knowledge"],"Opposite: second-hand (gián tiếp)");
+V("experience","/ɪkˈspɪəriəns/","noun · verb","cul","kinh nghiệm; trải nghiệm; trải qua","W S",[
+ ["(uncountable) the knowledge and skill that you have gained through doing something for a period of time; the process of gaining this","kinh nghiệm (không đếm được)",["My aunt has a lot of experience of travelling alone."]],
+ ["(countable) an event or activity that affects you in some way","một trải nghiệm (đếm được)",["Swimming with dolphins was an amazing experience."]],
+ ["(verb) to have a particular situation affect you or happen to you","trải qua, trải nghiệm",["They did not actually experience the culture of the country they were visiting."]]
+],["first-hand experience","an unforgettable experience","experience a culture"],"✗ I have many experiences in travelling → ✓ I have a lot of experience of travelling");
+
+/* ---------- 2. HOLIDAYS & TOURISTS ---------- */
+V("holidaymaker","/ˈhɒlədeɪmeɪkə(r)/","noun","hol","người đi nghỉ","W R",[
+ ["a person who is visiting a place on holiday","người đi nghỉ mát, du khách",["A recent survey of holidaymakers indicates that 76% did not leave their hotel."]]
+],[],"US: vacationer");
+V("resort","/rɪˈzɔːt/","noun","hol","khu nghỉ dưỡng","W S R",[
+ ["a place where a lot of people go on holiday","khu nghỉ dưỡng",["They did not leave their hotel or resort unless they went on a guided tour."]],
+ ["(the last resort) something that you do only if everything else has failed","phương án cuối cùng",["Sleeping at the airport was our last resort."]]
+],["a beach resort","a holiday resort"]);
+V("guided tour","/ˌɡaɪdɪd ˈtʊə(r)/","noun","hol","tour có hướng dẫn viên","W S R",[
+ ["a visit to a building or place with a guide who tells you about it","chuyến tham quan có hướng dẫn viên",["Many tourists only leave the resort on a guided tour.","We took a guided tour of the citadel."]]
+],["take/go on a guided tour"]);
+V("suntan","/ˈsʌntæn/","noun","hol","làn da rám nắng","W S",[
+ ["the brown colour that a person with pale skin gets after spending time in the sun","làn da rám nắng",["In my country, many people go abroad just to get a suntan."]]
+],["get a suntan"],"Cũng nói: a tan · sunburn = cháy nắng (bỏng da)");
+V("relax","/rɪˈlæks/","verb","hol","thư giãn; bình tĩnh; nới lỏng","W S",[
+ ["to rest while you are doing something enjoyable, especially after work or effort","nghỉ ngơi, thư giãn",["They simply wanted to go somewhere where they could relax."]],
+ ["to become or make somebody become calmer and less worried","bình tĩnh lại, bớt lo lắng",["Relax! The bus won't leave without us."]],
+ ["to allow rules, laws, etc. to become less strict","nới lỏng (luật lệ)",["The government has relaxed visa rules for tourists."]]
+],["relax on the beach","relax and enjoy"],"Adj: relaxing (thư giãn) · relaxed (cảm thấy thư thái)");
+V("comfort","/ˈkʌmfət/","noun · verb","hol","sự thoải mái; tiện nghi; an ủi","W",[
+ ["the state of being physically relaxed and free from pain","sự thoải mái (về thể chất)",["We need to leave the comfort of our hotel and go into the community."]],
+ ["things that make your life easier and more pleasant","tiện nghi",["The hotel has all the comforts of home."]],
+ ["a feeling of not suffering or worrying so much; (verb) to make somebody feel less worried or unhappy","sự an ủi; (động từ) an ủi",["My mum's words gave me a lot of comfort.","She comforted her little brother when he got lost."]]
+],["the comfort of your hotel/home","in comfort","comfort zone"],"Adj: comfortable /ˈkʌmftəbl/ – chỉ đọc 3 âm tiết!");
+V("destination","/ˌdestɪˈneɪʃn/","noun","hol","điểm đến","W S R",[
+ ["a place to which somebody/something is going or being sent","điểm đến",["A place that has become a popular tourist destination sometimes benefits."]]
+],["a popular tourist destination","a holiday destination"]);
+V("accommodation","/əˌkɒməˈdeɪʃn/","noun","hol","chỗ ở","W R",[
+ ["a place to live, work or stay in","chỗ ở",["Homestays are a cheap and friendly form of accommodation."]]
+],["luxury accommodation","tourist accommodation"],"Không đếm được (BrE) · 2 c + 2 m");
+V("package holiday","/ˈpækɪdʒ ˌhɒlədeɪ/","noun","hol","kỳ nghỉ trọn gói","W R",[
+ ["a holiday that is organized by a company at a fixed price and that includes the cost of travel, hotels, etc.","kỳ nghỉ trọn gói (vé + khách sạn + ăn uống)",["Package holidays are cheap, but tourists rarely meet local people."]]
+]);
+V("independent","/ˌɪndɪˈpendənt/","adj","hol","độc lập; tư nhân; tự lập","W S",[
+ ["(of a business) not owned or controlled by a large company","(cửa hàng, doanh nghiệp) độc lập, nhỏ lẻ",["Small, independent businesses struggle to compete against big companies."]],
+ ["able to do things for yourself; not needing help or money from other people","tự lập",["Travelling alone made me more independent."]],
+ ["(of countries) having their own government","(quốc gia) độc lập",["Vietnam became independent in 1945."]]
+],["independent shops","an independent traveller"]);
+V("chain","/tʃeɪn/","noun","hol","chuỗi; dây xích","W",[
+ ["a group of shops or hotels owned by the same company","chuỗi (cửa hàng, khách sạn)",["Big hotel chains are moving into the area."]],
+ ["a series of connected metal rings, used for pulling or fastening things","dây xích",["My bicycle chain broke on the way to school."]],
+ ["a connected series of events or people","chuỗi (sự kiện)",["The storm started a chain of events that closed the airport."]]
+],["a hotel chain","a chain of restaurants"]);
+V("survey","/ˈsɜːveɪ/ (n) · /səˈveɪ/ (v)","noun · verb","hol","cuộc khảo sát; khảo sát","W",[
+ ["(noun) an investigation of the opinions, behaviour, etc. of a group of people, usually done by asking them questions","cuộc khảo sát",["A recent survey of holidaymakers indicates that 76% did not leave their hotel."]],
+ ["(verb) to investigate the opinions or behaviour of a group of people by asking them a series of questions","khảo sát, thăm dò",["The company surveyed 200 tourists about their holidays."]],
+ ["(verb) to look carefully at the whole of something, especially in order to get a general impression of it","quan sát toàn bộ",["From the top of the tower, we surveyed the whole city."]]
+],["carry out a survey","a survey of…"],"Trọng âm: danh từ SURvey · động từ surVEY");
+V("indicate","/ˈɪndɪkeɪt/","verb","hol","cho thấy; chỉ vào","W",[
+ ["to show that something is true or exists","cho thấy, chỉ ra",["A recent survey indicates that most tourists never leave their resort.","The graph indicates a rise in visitors."]],
+ ["to point at somebody/something, especially with your finger or your head","chỉ vào, ra hiệu",["The guide indicated the way to the temple."]]
+],["research/surveys indicate that…"]);
+
+/* ---------- 3. TV, FILMS & LEARNING (for Essay) ---------- */
+V("documentary","/ˌdɒkjuˈmentri/","noun","media","phim tài liệu","W S",[
+ ["a film or a radio or television programme giving facts about something","phim tài liệu",["I watched a documentary about Japan's food culture.","Wildlife documentaries show animals that most people never see."]]
+],["a documentary about/on…","a wildlife documentary"]);
+V("programme","/ˈprəʊɡræm/","noun","media","chương trình","W S",[
+ ["something that people watch on television or listen to on the radio","chương trình (TV, radio)",["There are many travel programmes on TV these days."]],
+ ["a plan of things that will be done or included in the development of something","chương trình, kế hoạch hoạt động",["The hotel offers a programme of cultural activities."]]
+],["a TV/travel programme","watch a programme"],"US spelling: program");
+V("stereotype","/ˈsteriətaɪp/","noun · verb","media","định kiến, khuôn mẫu","W",[
+ ["(noun) a fixed idea or image that many people have of a particular type of person or thing, but which is often not true in reality","định kiến, hình ảnh rập khuôn",["Films often show stereotypes of foreign people."]],
+ ["(verb) to form a fixed idea about a person or thing which may not really be true","rập khuôn, gán định kiến",["Tourists are sometimes stereotyped as rude and noisy."]]
+],["a cultural stereotype","break a stereotype"]);
+V("misleading","/ˌmɪsˈliːdɪŋ/","adj","media","gây hiểu lầm","W",[
+ ["giving the wrong idea or impression and making you believe something that is not true","gây hiểu lầm, sai lệch",["Some travel films give a misleading picture of a country.","The advert was misleading – the hotel was not near the beach."]]
+],["a misleading picture/impression"]);
+V("realistic","/ˌriːəˈlɪstɪk/","adj","media","thực tế; chân thực","W",[
+ ["accepting in a sensible way what it is actually possible to do or achieve in a particular situation","thực tế (cách suy nghĩ)",["It isn't realistic to visit every country you are interested in."]],
+ ["representing things as they are in real life","chân thực, giống thật",["The film gives a realistic picture of life in the countryside."]]
+],["a realistic picture of…"],"Opposite: unrealistic");
+V("atmosphere","/ˈætməsfɪə(r)/","noun","media","bầu không khí; khí quyển","W S",[
+ ["the feeling or mood that you have in a particular place or situation","bầu không khí, không khí (của một nơi)",["You can't feel the atmosphere of a night market by watching TV."]],
+ ["the mixture of gases that surrounds the earth","khí quyển",["Planes release a lot of carbon dioxide into the atmosphere."]]
+],["a lively/peaceful atmosphere","feel the atmosphere"]);
+V("perspective","/pəˈspektɪv/","noun","media","góc nhìn, quan điểm","W",[
+ ["a particular attitude towards something; a way of thinking about something","góc nhìn, quan điểm",["Talking to local people gives you a new perspective on their country."]],
+ ["the ability to think about problems and decisions in a reasonable way without exaggerating their importance","cái nhìn đúng mực, tỉnh táo",["Travelling helps you keep your problems in perspective."]]
+],["a new perspective on…","from a different perspective"]);
+V("depict","/dɪˈpɪkt/","verb","media","miêu tả, khắc họa","W",[
+ ["to show an image of somebody/something in a picture","vẽ, thể hiện (bằng hình ảnh)",["The painting depicts a small village in the mountains."]],
+ ["to describe something in words, or give an impression of something in words or with a picture","mô tả, khắc họa",["The film depicts Vietnam as a peaceful, rural country."]]
+],["depict somebody/something as…"]);
+V("glimpse","/ɡlɪmps/","noun · verb","media","cái nhìn thoáng qua; thoáng thấy","W",[
+ ["(noun) a look at somebody/something for a very short time, when you do not see the person or thing completely","cái nhìn thoáng qua",["We caught a glimpse of the mountain before the clouds came."]],
+ ["(noun) a short experience of something that helps you to understand it","sự hình dung sơ lược (về điều gì)",["TV programmes give us only a glimpse of another country.","The homestay gave us a glimpse into village life."]],
+ ["(verb) to see somebody/something for a moment, but not very clearly","thoáng thấy",["I glimpsed a dolphin from the boat."]]
+],["catch a glimpse of","a glimpse into/of"]);
+V("virtual","/ˈvɜːtʃuəl/","adj","media","ảo; gần như","W",[
+ ["made to appear to exist by the use of computer software, for example on the internet","ảo (trên máy tính, internet)",["You can take a virtual tour of the Louvre online."]],
+ ["almost or very nearly the thing described, so that any slight difference is not important","gần như, hầu như",["In winter, the beach town is a virtual ghost town."]]
+],["a virtual tour","virtual reality"]);
+V("authentic","/ɔːˈθentɪk/","adj","media","đích thực, nguyên bản","W S R",[
+ ["true and accurate; genuine","đích thực, nguyên bản, đúng chất",["Staying with a local family is a more authentic experience than watching TV.","Where can I find authentic Vietnamese food in Berlin?"]]
+],["an authentic experience","authentic food"]);
+
+/* ---------- 4. EFFECTS OF TOURISM ---------- */
+V("environmental","/ɪnˌvaɪrənˈmentl/","adj","eff","thuộc môi trường","W",[
+ ["connected with the natural conditions in which people, animals and plants live; connected with the environment","thuộc về môi trường",["There are environmental problems, since more tourists mean more pollution."]]
+],["environmental problems","environmental damage"],"Spelling: enviRONment (✗ enviroment)");
+V("pollution","/pəˈluːʃn/","noun","eff","sự ô nhiễm","W R",[
+ ["the process of making air, water, soil, etc. dirty; the state of being dirty","sự ô nhiễm",["More tourists mean more pollution."]]
+],["air/water pollution","cause pollution"]);
+V("compete","/kəmˈpiːt/","verb","eff","cạnh tranh; thi đấu","W",[
+ ["to try to be more successful or better than somebody else who is trying to do the same as you","cạnh tranh",["Small businesses struggle to compete against big companies and hotel chains."]],
+ ["to take part in a contest, game, etc.","thi đấu, tham gia cuộc thi",["Ten teams compete in the boat race every spring."]]
+],["compete with/against somebody","compete for something"]);
+V("struggle","/ˈstrʌɡl/","verb · noun","eff","chật vật, vật lộn","W",[
+ ["(verb) to try very hard to do something when it is difficult or when there are a lot of problems","chật vật, cố gắng vất vả",["Small, independent businesses struggle to compete."]],
+ ["(noun) something that is difficult for you to do or achieve","việc khó khăn, sự vất vả",["Finding a cheap hotel in summer was a real struggle."]]
+],["struggle to do something","a real struggle"]);
+V("unique","/juˈniːk/","adj","eff","độc nhất; đặc biệt; chỉ có ở","W S",[
+ ["being the only one of its kind","độc nhất, duy nhất",["Every place has its own unique culture."]],
+ ["very special or unusual","rất đặc biệt, có một không hai",["Hạ Long Bay is a unique place."]],
+ ["(unique to) belonging to or connected with one particular person, place or thing","chỉ có ở",["This dish is unique to Huế."]]
+],["unique identity","unique to…"]);
+V("identity","/aɪˈdentəti/","noun","eff","bản sắc; danh tính","W R",[
+ ["the characteristics, feelings or beliefs that make people different from others","bản sắc",["A popular place is at risk of losing its unique cultural identity."]],
+ ["who or what somebody/something is","danh tính",["You need your passport to prove your identity at the airport."]]
+],["cultural identity","lose your identity"]);
+V("benefit","/ˈbenɪfɪt/","noun · verb","eff","lợi ích; có lợi, hưởng lợi","W R",[
+ ["(noun) an advantage that something gives you; a helpful and useful effect that something has","lợi ích",["Tourism brings many benefits to local people."]],
+ ["(verb) to be in a better position because of something","hưởng lợi, được lợi",["They benefited from personally experiencing other cultures.","A popular destination sometimes benefits, since more jobs are created."]]
+],["benefit from something","bring benefits"]);
+V("disadvantage","/ˌdɪsədˈvɑːntɪdʒ/","noun","eff","bất lợi, nhược điểm","W",[
+ ["something that causes problems and tends to stop somebody/something from succeeding or making progress","điều bất lợi, nhược điểm",["However, there are also disadvantages.","The main disadvantage of TV is that you can't talk to anyone."]]
+],["advantages and disadvantages","the main disadvantage"]);
+V("at risk","/ət ˈrɪsk/","phrase","eff","có nguy cơ","W",[
+ ["in danger of something unpleasant or harmful happening","có nguy cơ, gặp nguy hiểm",["A place that becomes popular with tourists is at risk of losing its identity.","Coral reefs are at risk from pollution."]]
+],["at risk of + V-ing","at risk from something"]);
+V("wildlife","/ˈwaɪldlaɪf/","noun","eff","động vật hoang dã","W S",[
+ ["animals, birds, insects, etc. that are wild and live in a natural environment","động vật hoang dã",["I spent two weeks on an island that is famous for its wildlife."]]
+],["wildlife documentary","protect wildlife"],"Không đếm được: ✗ wildlifes");
+V("countryside","/ˈkʌntrisaɪd/","noun","eff","vùng nông thôn","W S",[
+ ["land outside towns and cities, with fields, woods, etc.","vùng nông thôn, miền quê",["Most tourists who visit my country rarely explore the countryside."]]
+],["the countryside","in the countryside"],"Thường đi với 'the' · không đếm được");
+V("crowd","/kraʊd/","noun · verb","eff","đám đông; tụ tập","W S",[
+ ["(noun) a large number of people gathered together in a public place","đám đông",["There aren't many places where you can get away from the crowds of tourists."]],
+ ["(verb) to fill a place so there is little room to move","chen chúc, tụ tập đông",["Tourists crowded into the small temple."]]
+],["crowds of tourists","avoid the crowds"],"Adj: crowded, overcrowded");
+
+/* ---------- 5. USEFUL PHRASES (từ bài Grammar & Writing) ---------- */
+V("look up to","/ˌlʊk ˈʌp tə/","phrasal verb","phr","kính trọng, ngưỡng mộ","S W",[
+ ["to admire or respect somebody","kính trọng, ngưỡng mộ",["My cousin Andy is someone I really look up to."]]
+],[],"Opposite: look down on (coi thường)");
+V("get away from","/ˌɡet əˈweɪ frəm/","phrasal verb","phr","thoát khỏi, tránh xa","S W",[
+ ["to escape from a place or person","thoát khỏi, tránh xa",["There aren't many places where you can get away from the crowds of tourists."]],
+ ["(get away) to have a holiday","đi nghỉ, đi chơi xa",["We're hoping to get away for a few days at Christmas."]]
+],["get away from it all"]);
+V("make an effort","/ˌmeɪk ən ˈefət/","phrase","phr","cố gắng, nỗ lực","W S",[
+ ["to try hard to do something","cố gắng, nỗ lực",["We need to make an effort to appreciate other cultures.","Make an effort to learn a few words of the local language."]]
+],["make an effort to do something"],"✗ do an effort → ✓ make an effort");
+V("interest","/ˈɪntrəst/","noun","phr","sự quan tâm; sở thích; tiền lãi","W S",[
+ ["the feeling that you have when you want to know or learn more about somebody/something","sự quan tâm, hứng thú",["They show little interest in the local people or their way of life."]],
+ ["an activity or a subject that you enjoy doing or learning about","sở thích",["My interests include travel and photography."]],
+ ["the extra money that you pay back when you borrow money","tiền lãi",["The bank charges 5% interest on the loan."]]
+],["show (an) interest in","take an interest in"],"Phát âm 3 âm tiết: /ˈɪntrəst/ (không đọc in-ter-est)");
+V("fault","/fɔːlt/","noun","phr","khuyết điểm; lỗi; hỏng hóc","S",[
+ ["a bad or weak aspect of somebody's character","tật xấu, khuyết điểm",["My brother has only two faults: everything he says and everything he does."]],
+ ["the responsibility for something wrong that has happened or been done","lỗi (trách nhiệm)",["It's not my fault that we missed the bus."]],
+ ["something that is wrong with a machine","hỏng hóc, trục trặc",["There was a fault in the plane's engine."]]
+],["it's (not) my fault"]);
+
+/* ---------- 6. LINKING & OPINION (Spelling) ---------- */
+V("century","/ˈsentʃəri/","noun","link","thế kỷ","W",[
+ ["a period of 100 years","thế kỷ",["At the beginning of the last century, people did not have as many holidays."]]
+],["the last century","the 21st century"],"Spelling: cenTURY (✗ centry)");
+V("although","/ɔːlˈðəʊ/","conjunction","link","mặc dù","W S R",[
+ ["despite the fact that","mặc dù",["Although companies specialising in foreign travel existed, few people used them."]],
+ ["used to mean 'but' or 'however' when you are commenting on a statement","nhưng, tuy nhiên",["The hotel was lovely, although it was a bit expensive."]]
+],[],"Spelling: althouGH (✗ althought) · ✗ Although…, but…");
+V("nowadays","/ˈnaʊədeɪz/","adverb","link","ngày nay","W S R",[
+ ["at the present time, in contrast with the past","ngày nay",["Nowadays it seems that everybody travels abroad for their holidays."]]
+],[],"Spelling: now-A-days (✗ nowdays)");
+V("therefore","/ˈðeəfɔː(r)/","adverb","link","vì vậy, do đó","W R",[
+ ["used to introduce the logical result of something that has just been mentioned","vì vậy, do đó",["Therefore, we need to ask ourselves if this is a good thing or a bad thing."]]
+],[],"Spelling: thEREfore (✗ therfore)");
+V("unfortunately","/ʌnˈfɔːtʃənətli/","adverb","link","không may, đáng tiếc","W S R",[
+ ["used to say that a particular situation or fact makes you sad or disappointed","thật không may, đáng tiếc là",["Unfortunately, I believe that mass tourism is not such a good thing."]]
+],[],"Spelling: unfortunatE + ly (✗ unfortunatly)");
+V("sometimes","/ˈsʌmtaɪmz/","adverb","link","đôi khi","W S R",[
+ ["occasionally rather than all of the time","đôi khi, thỉnh thoảng",["A popular tourist destination sometimes benefits from tourism."]]
+],[],"sometimes (đôi khi) ≠ sometime (một lúc nào đó: I'll visit you sometime.)");
+V("problem","/ˈprɒbləm/","noun","link","vấn đề","W S",[
+ ["a thing that is difficult to deal with or to understand","vấn đề, khó khăn",["First of all, there are environmental problems."]]
+],["cause problems","solve a problem"],"Spelling: probLEM (✗ probelm)");
+V("finally","/ˈfaɪnəli/","adverb","link","cuối cùng","W S R",[
+ ["used to introduce the last in a list of things","cuối cùng (ý cuối trong danh sách)",["Finally, a popular place is at risk of losing its cultural identity."]],
+ ["after a long time, especially when there has been some difficulty or delay","cuối cùng thì (sau thời gian dài)",["After ten hours on the bus, we finally arrived."]]
+],[],"Spelling: final + ly = fina-LL-y (✗ finaly)");
+V("in conclusion","/ɪn kənˈkluːʒn/","phrase","link","tóm lại, kết luận","W R",[
+ ["used to introduce the last part of a speech or piece of writing","để kết luận, tóm lại",["In conclusion, overseas travel is fun for the traveller, but there is a price to pay."]]
+],[],"Spelling: concluSion (✗ conclucion)");
+V("in my opinion","/ɪn ˌmaɪ əˈpɪnjən/","phrase","link","theo ý kiến của tôi","W S R",[
+ ["used to introduce what you think about something","theo ý kiến của tôi",["In my opinion, travel can help us to appreciate other cultures."]]
+],[],"Spelling: oPinion (✗ oppinion) · ✗ In my opinion, I think…");
+V("consequently","/ˈkɒnsɪkwəntli/","adverb","link","do đó, vì thế","W",[
+ ["as a result","kết quả là, do đó",["Consequently, they learn no more about the country than people who stay at home."]]
+],[],"= as a result / therefore");
+V("as a result","/əz ə rɪˈzʌlt/","phrase","link","kết quả là","W R",[
+ ["used to introduce the effect of something","kết quả là, vì thế",["As a result, they returned home with a greater appreciation of other cultures."]]
+],["as a result of something"]);
+V("first of all","/ˌfɜːst əv ˈɔːl/","phrase","link","trước hết","W S",[
+ ["before doing anything else; as the first point","trước hết, đầu tiên",["First of all, there are environmental problems."]]
+],["first of all – secondly – finally"]);
+V("partly","/ˈpɑːtli/","adverb","link","một phần","W",[
+ ["to some extent; not completely","một phần, phần nào",["I partly agree with this statement.","Partly as a result of this, the town lost its identity."]]
+],["partly true","partly agree"]);
+
+// ===================== CORE HELPERS =====================
+const EMAIL = "maibuingoc.662@gmail.com";
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const norm = s => (s || "").toLowerCase().replace(/[’‘`]/g, "'").replace(/[.,!?;:"“”()]/g, " ").replace(/\s+/g, " ").trim();
+function h(html) { const t = document.createElement("template"); t.innerHTML = html.trim(); return t.content.firstElementChild; }
+const store = {
+  get(k) { try { return localStorage.getItem("u8hw:" + k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem("u8hw:" + k, v); } catch (e) {} }
+};
+function toast(msg, type = "") { const t = h(`<div class="toast ${type}">${msg}</div>`); $("#toasts").append(t); setTimeout(() => t.remove(), 3800); }
+const ICON = {
+  spk: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 10v4h4l5 4V6L7 10H3zm13.5 2A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>',
+  mic: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11h-2z"/></svg>',
+  play: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>',
+  stop: '<svg viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>',
+  cmp: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg>'
+};
+
+// ===================== TEXT-TO-SPEECH =====================
+let voices = [];
+function loadVoices() { if ("speechSynthesis" in window) voices = speechSynthesis.getVoices(); }
+if ("speechSynthesis" in window) { loadVoices(); speechSynthesis.onvoiceschanged = loadVoices; }
+const accent = () => $("#accent").value;
+const rate = () => parseFloat($("#rate").value);
+function pickVoice() {
+  const L = accent(), pref = /Google|Natural|Microsoft|Samantha|Daniel|Serena|Kate|Libby|Sonia|Ryan/;
+  return voices.find(v => v.lang.replace("_", "-") === L && pref.test(v.name)) || voices.find(v => v.lang.replace("_", "-") === L) || voices.find(v => /^en/i.test(v.lang));
+}
+function utter(text, r) { const u = new SpeechSynthesisUtterance(text); u.lang = accent(); const v = pickVoice(); if (v) u.voice = v; u.rate = r || rate(); return u; }
+let speakingEl = null;
+function speak(text, r, el, onend) {
+  if (!("speechSynthesis" in window)) { toast("Trình duyệt không hỗ trợ đọc. Hãy dùng Chrome/Edge/Safari.", "err"); return; }
+  speechSynthesis.cancel();
+  if (speakingEl) speakingEl.classList.remove("speaking-now");
+  const u = utter(text, r);
+  if (el) { speakingEl = el; el.classList.add("speaking-now"); }
+  u.onend = () => { if (el) el.classList.remove("speaking-now"); if (onend) onend(); };
+  u.onerror = () => { if (el) el.classList.remove("speaking-now"); };
+  speechSynthesis.speak(u);
+}
+
+// ===================== RECORDER =====================
+const Rec = { mr: null, urls: {}, timer: null };
+function recWidget(id, { compact = false, dl = false, cmp = "" } = {}) {
+  return h(`<div class="rec-w ${compact ? "compact" : ""}">
+    <button type="button" class="btn-rec" data-rec="${id}" title="Ghi âm giọng của em">${ICON.mic}${compact ? "" : "<span>Ghi âm</span>"}</button>
+    <button type="button" class="btn-play" data-play="${id}" disabled title="Nghe lại bản ghi">${ICON.play}${compact ? "" : "<span>Nghe lại</span>"}</button>
+    ${cmp ? `<button type="button" class="btn-cmp" data-cmp="${id}" data-cmptext="${esc(cmp)}" disabled title="So sánh: giọng mẫu → giọng em">${ICON.cmp}${compact ? "" : "<span>So sánh</span>"}</button>` : ""}
+    ${dl ? `<a class="btn-dl hidden" data-dl="${id}">⬇ Tải bản ghi</a>` : ""}
+    <span class="rec-time" data-rect="${id}"></span></div>`);
+}
+async function toggleRec(id, btn) {
+  if (Rec.mr && Rec.mr.state === "recording") { Rec.mr.stop(); return; }
+  if (!navigator.mediaDevices || !window.MediaRecorder) { toast("Trình duyệt chưa hỗ trợ ghi âm. Hãy mở bằng Chrome hoặc Safari mới.", "err"); return; }
+  let stream;
+  try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); }
+  catch (e) { toast("Không truy cập được micro. Hãy cho phép quyền micro trên trình duyệt.", "err"); return; }
+  window.speechSynthesis && window.speechSynthesis.cancel();
+  const mr = new MediaRecorder(stream); const chunks = []; Rec.mr = mr;
+  const timeEl = $(`[data-rect="${id}"]`); const t0 = Date.now();
+  mr.ondataavailable = e => { if (e.data.size) chunks.push(e.data); };
+  mr.onstop = () => {
+    stream.getTracks().forEach(t => t.stop()); clearInterval(Rec.timer); Rec.mr = null;
+    const type = mr.mimeType || "audio/webm"; const blob = new Blob(chunks, { type });
+    if (Rec.urls[id]) URL.revokeObjectURL(Rec.urls[id]);
+    Rec.urls[id] = URL.createObjectURL(blob);
+    btn.classList.remove("recording"); btn.innerHTML = ICON.mic + (btn.closest(".compact") ? "" : "<span>Ghi lại</span>");
+    $$(`[data-play="${id}"]`).forEach(p => { p.disabled = false; p.classList.add("ready"); });
+    $$(`[data-cmp="${id}"]`).forEach(p => { p.disabled = false; p.classList.add("ready"); });
+    const a = $(`[data-dl="${id}"]`);
+    if (a) { a.href = Rec.urls[id]; a.download = `${(getName() || "student").replace(/\s+/g, "_")}_${id}.${type.includes("mp4") ? "m4a" : "webm"}`; a.classList.remove("hidden"); }
+    if (timeEl) timeEl.textContent = timeEl.textContent ? "✓ " + timeEl.textContent.replace("● ", "") : "";
+  };
+  mr.start(); btn.classList.add("recording"); btn.innerHTML = ICON.stop + (btn.closest(".compact") ? "" : "<span>Dừng</span>");
+  if (timeEl) { Rec.timer = setInterval(() => { const s = Math.floor((Date.now() - t0) / 1000); timeEl.textContent = `● ${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; }, 250); }
+}
+const playRec = id => { if (Rec.urls[id]) new Audio(Rec.urls[id]).play(); };
+
+// ===================== SPEECH RECOGNITION (pronunciation check) =====================
+function listen(onResult, onErr) {
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (!SR) { toast("Trình duyệt chưa hỗ trợ chấm phát âm. Hãy dùng Chrome hoặc Edge.", "err"); onErr && onErr("unsupported"); return null; }
+  const r = new SR(); r.lang = accent(); r.interimResults = false; r.maxAlternatives = 5;
+  r.onresult = e => onResult([...e.results[0]].map(a => a.transcript));
+  r.onerror = e => onErr && onErr(e.error);
+  r.onnomatch = () => onErr && onErr("no-match");
+  try { r.start(); } catch (e) { onErr && onErr("start"); }
+  return r;
+}
+const wnorm = s => norm(s).replace(/-/g, " ").replace(/\s+/g, " ").trim();
+function matchScore(target, alts) {
+  const tw = wnorm(target).split(" "); let best = 0, bestAlt = alts[0] || "";
+  alts.forEach(a => { const aw = wnorm(a).split(" "); const hit = tw.filter(w => aw.includes(w)).length / tw.length; if (hit > best) { best = hit; bestAlt = a; } });
+  return [best, bestAlt];
+}
+
+// ===================== GLOBAL CLICK DELEGATION =====================
+document.addEventListener("click", e => {
+  const say = e.target.closest("[data-say]");
+  if (say) { speak(say.dataset.say, say.dataset.slow ? 0.6 : undefined, say); return; }
+  const rec = e.target.closest("[data-rec]");
+  if (rec) { toggleRec(rec.dataset.rec, rec); return; }
+  const pl = e.target.closest("[data-play]");
+  if (pl) { playRec(pl.dataset.play); return; }
+  const cm = e.target.closest("[data-cmp]");
+  if (cm) { const id = cm.dataset.cmp; if (!Rec.urls[id]) { toast("Em hãy ghi âm trước nhé!"); return; } speak(cm.dataset.cmptext, undefined, cm, () => setTimeout(() => playRec(id), 350)); return; }
+});
+
+// ===================== SECTIONS / SUBMISSION =====================
+const SEC = {};
+const SEC_TITLES = { vocab: "Vocabulary practice", writing: "Writing Task 2 – Ex 1–4", essay: "Writing Task 2 – Essay (Ex 5)", grammar: "Grammar – Relative pronouns", spelling: "Spelling – Linking phrases" };
+function sec(k) { return SEC[k] || (SEC[k] = { items: [], checks: [] }); }
+function item(k, label, get, isBlank) { sec(k).items.push({ label, get, isBlank }); }
+function check(k, label, fn) { sec(k).checks.push({ label, fn }); }
+
+function exCard(k, num, title, instr, opts = {}) {
+  const c = h(`<div class="ex"><div class="ex-h"><span class="ex-n">${num}</span><div><h4>${title}</h4>${instr ? `<p class="ex-i">${instr}</p>` : ""}</div></div><div class="ex-b"></div><div class="ex-f"></div></div>`);
+  c.body = $(".ex-b", c); c.foot = $(".ex-f", c);
+  if (opts.check) {
+    check(k, `Ex ${num}`, opts.check);
+    const btn = h(`<button class="btn sm">✔ Kiểm tra</button>`); const sc = h(`<span class="score hidden"></span>`);
+    btn.onclick = () => { const [a, b] = opts.check(); showScore(sc, a, b); if (opts.after) opts.after(); };
+    c.foot.append(btn, sc);
+  }
+  if (opts.key) {
+    const kb = h(`<button class="btn sm ghost">👁 Xem đáp án</button>`); const kd = h(`<div class="key">${opts.key}</div>`);
+    kb.onclick = () => { kd.classList.toggle("show"); kb.textContent = kd.classList.contains("show") ? "🙈 Ẩn đáp án" : "👁 Xem đáp án"; };
+    c.foot.append(kb); c.append(kd); c.keyEl = kd;
+  }
+  return c;
+}
+function showScore(el, a, b) {
+  el.classList.remove("hidden", "good", "mid", "low");
+  const r = b ? a / b : 0; el.classList.add(r >= .8 ? "good" : r >= .5 ? "mid" : "low");
+  el.textContent = `${a}/${b} ${r === 1 ? "🎉 Tuyệt vời!" : r >= .8 ? "👍 Rất tốt" : r >= .5 ? "💪 Cố lên" : "📖 Xem lại nhé"}`;
+}
+function mark(el, ok) { el.classList.remove("ok", "bad"); el.classList.add(ok ? "ok" : "bad"); return ok ? 1 : 0; }
+function submitBar(k, extra = "") {
+  return h(`<div class="submit-bar"><div class="txt"><b>📨 Nộp bài: ${SEC_TITLES[k]}</b><small>Bài làm và điểm tự động sẽ được gửi tới email của cô. ${extra}</small><div class="status" data-status="${k}"></div></div><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn coral" data-submit="${k}">Nộp bài phần này</button><button class="btn ghost" data-submit-all>📨 Nộp toàn bộ</button></div></div>`);
+}
+const getName = () => $("#studentName").value.trim();
+
+const SEC_ORDER = ["vocab", "writing", "essay", "grammar", "spelling"];
+const SEC_SHORT = { vocab: "VOCAB", writing: "WRITING", essay: "ESSAY", grammar: "GRAMMAR", spelling: "SPELLING" };
+function collect(k, prefix = "") {
+  const S = sec(k); let tot = 0, got = 0; const out = {}; const scoreLines = []; let blank = 0;
+  S.checks.forEach(c => { const [a, b] = c.fn(); got += a; tot += b; scoreLines.push(`${c.label}: ${a}/${b}`); });
+  if (tot) { out[prefix + "Điểm tự động"] = `${got}/${tot} (${Math.round(got / tot * 100)}%)`; out[prefix + "Điểm từng bài"] = scoreLines.join(" | "); }
+  S.items.forEach(it => { let v = it.get(); if (Array.isArray(v)) v = v.join(" | "); v = (v && String(v).trim()) || ""; if (!v || (it.isBlank && it.isBlank(v))) blank++; out[prefix + it.label] = v || "(bỏ trống)"; });
+  return { out, got, tot, blank, total: S.items.length };
+}
+async function sendPayload(payload) {
+  try {
+    const res = await fetch(`https://formsubmit.co/ajax/${EMAIL}`, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(payload) });
+    const j = await res.json().catch(() => ({}));
+    if (res.ok && String(j.success) !== "false") return { ok: true };
+    throw new Error(j.message || "FormSubmit error");
+  } catch (err) {
+    // Fallback: classic form post in a new tab
+    const f = h(`<form action="https://formsubmit.co/${EMAIL}" method="POST" target="_blank" class="hidden"></form>`);
+    Object.entries(payload).forEach(([key, v]) => { const i = document.createElement("textarea"); i.name = key; i.value = v; f.append(i); });
+    document.body.append(f); f.submit(); f.remove();
+    return { ok: false, msg: err.message || "" };
+  }
+}
+function needName() {
+  if (getName()) return false;
+  toast("⚠️ Em hãy nhập họ tên ở đầu trang trước khi nộp bài.", "err"); window.scrollTo({ top: 0, behavior: "smooth" }); $("#studentName").focus(); return true;
+}
+async function submitSection(k, btn) {
+  if (needName()) return;
+  const name = getName(); const C = collect(k);
+  const payload = { "Học sinh": name, "Phần": "[HOMEWORK] " + SEC_TITLES[k], "Thời gian nộp": new Date().toLocaleString("vi-VN"), ...C.out };
+  payload._subject = `[IELTS Unit 8 – Homework] ${SEC_TITLES[k]} – ${name}`;
+  payload._template = "table"; payload._captcha = "false";
+  btn.disabled = true; const old = btn.textContent; btn.textContent = "⏳ Đang gửi…";
+  const r = await sendPayload(payload); const status = $(`[data-status="${k}"]`);
+  if (r.ok) { toast("✅ Đã nộp bài thành công!", "ok"); status.textContent = `✓ Đã nộp lúc ${new Date().toLocaleTimeString("vi-VN")}${C.tot ? ` · Điểm tự động: ${C.got}/${C.tot}` : ""}`; }
+  else { toast("📨 Đã mở trang gửi dự phòng trong tab mới. Em xác nhận ở đó nhé."); status.textContent = "↗ Đã gửi qua trang dự phòng (" + r.msg + ")"; }
+  markDone(k); document.dispatchEvent(new CustomEvent("submitted", { detail: k }));
+  btn.disabled = false; btn.textContent = old;
+}
+function openSubmitAll() {
+  const rows = SEC_ORDER.map(k => { const C = collect(k); const done = C.total - C.blank; const pct = C.total ? Math.round(done / C.total * 100) : 0;
+    return `<tr><td><b>${SEC_TITLES[k]}</b></td><td>${done}/${C.total} câu <div class="pbar"><i style="width:${pct}%"></i></div></td><td>${C.tot ? `${C.got}/${C.tot}` : "—"}</td></tr>`; }).join("");
+  const words = ($("#e_essay").value.trim().match(/\S+/g) || []).length;
+  $("#saBody").innerHTML = `<table class="tbl"><tr><th>Phần</th><th>Đã làm</th><th>Điểm tự động</th></tr>${rows}</table>
+    ${words < 250 ? `<p class="warn" style="margin:8px 0">⚠️ Bài essay mới có <b>${words}</b> từ (cần ít nhất 250).</p>` : `<p class="tip" style="margin:8px 0">✅ Bài essay: ${words} từ.</p>`}
+    <p style="margin:6px 0;color:var(--muted);font-size:14px">Các câu bỏ trống sẽ được ghi là “(bỏ trống)”. Em vẫn có thể nộp lại sau khi sửa.</p>`;
+  $("#saModal").classList.add("open");
+}
+async function submitAll(btn) {
+  if (needName()) { $("#saModal").classList.remove("open"); return; }
+  const name = getName(); let G = 0, T = 0; const summary = []; const body = {};
+  SEC_ORDER.forEach(k => { const C = collect(k, `[${SEC_SHORT[k]}] `); G += C.got; T += C.tot; summary.push(`${SEC_TITLES[k]}: ${C.tot ? `${C.got}/${C.tot}` : "—"} · làm ${C.total - C.blank}/${C.total} câu`); Object.assign(body, C.out); });
+  const payload = { "Học sinh": name, "Phần": "[HOMEWORK] TOÀN BỘ BÀI (5 phần)", "Thời gian nộp": new Date().toLocaleString("vi-VN"), "TỔNG ĐIỂM TỰ ĐỘNG": `${G}/${T} (${T ? Math.round(G / T * 100) : 0}%)`, "Tóm tắt từng phần": summary.join(" || "), ...body };
+  payload._subject = `[IELTS Unit 8 – Homework] TOÀN BỘ BÀI – ${name}`;
+  payload._template = "table"; payload._captcha = "false";
+  btn.disabled = true; const old = btn.textContent; btn.textContent = "⏳ Đang gửi…";
+  const r = await sendPayload(payload);
+  const stamp = r.ok ? `✓ Đã nộp (toàn bộ) lúc ${new Date().toLocaleTimeString("vi-VN")}` : "↗ Đã gửi (toàn bộ) qua trang dự phòng";
+  SEC_ORDER.forEach(k => { markDone(k); const st = $(`[data-status="${k}"]`); if (st) st.textContent = stamp; document.dispatchEvent(new CustomEvent("submitted", { detail: k })); });
+  $("#saStatus").textContent = stamp + ` · Tổng điểm tự động: ${G}/${T}`;
+  toast(r.ok ? "✅ Đã nộp toàn bộ bài thành công!" : "📨 Đã mở trang gửi dự phòng trong tab mới. Em xác nhận ở đó nhé.", r.ok ? "ok" : "");
+  btn.disabled = false; btn.textContent = old; $("#saModal").classList.remove("open");
+}
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-submit]"); if (b) { submitSection(b.dataset.submit, b); return; }
+  if (e.target.closest("[data-submit-all]")) { openSubmitAll(); return; }
+  if (e.target.closest("#saGo")) { submitAll($("#saGo")); return; }
+  if (e.target.closest("#saClose") || e.target.id === "saModal") $("#saModal").classList.remove("open");
+});
+function markDone(k) { const d = JSON.parse(store.get("done") || "[]"); if (!d.includes(k)) d.push(k); store.set("done", JSON.stringify(d)); refreshDone(); }
+function refreshDone() {
+  const d = JSON.parse(store.get("done") || "[]"); $("#progN").textContent = d.length;
+  $$(".tab-btn[data-sec]").forEach(b => { const ks = b.dataset.sec.split(" "); b.classList.toggle("done", ks.every(x => d.includes(x))); });
+  $$(".task[data-task]").forEach(t => { const ok = d.includes(t.dataset.task); t.classList.toggle("done", ok); $(".st", t).textContent = ok ? "✓ Đã nộp" : "Chưa nộp"; });
+}
+
+// ===================== REUSABLE WIDGETS =====================
+// text with [[key words]] ; paragraphs separated by "\n\n"
+function hiliter(id, text, { fixed = [] } = {}) {
+  const toks = []; let inside = false; const paras = text.split("\n\n");
+  const el = h(`<div class="hl-w" id="${id}"></div>`);
+  paras.forEach(pt => {
+    const p = document.createElement("p");
+    pt.split(/\s+/).filter(Boolean).forEach(raw => {
+      let t = raw; if (t.startsWith("[[")) { inside = true; t = t.slice(2); }
+      const k = inside; if (t.includes("]]")) { t = t.replace("]]", ""); inside = false; }
+      const i = toks.length; toks.push({ t, k });
+      p.append(h(`<span class="w ${fixed.includes(i) ? "fixed" : ""}" data-i="${i}">${esc(t)}</span>`)); p.append(document.createTextNode(" "));
+    });
+    el.append(p);
+  });
+  JSON.parse(store.get("hl:" + id) || "[]").forEach(i => { const w = $(`.w[data-i="${i}"]`, el); if (w) w.classList.add("hl"); });
+  el.addEventListener("click", e => {
+    const w = e.target.closest(".w"); if (!w || w.classList.contains("fixed")) return;
+    w.classList.toggle("hl"); $$(".w", el).forEach(x => x.classList.remove("miss", "wrong", "good"));
+    store.set("hl:" + id, JSON.stringify($$(".w.hl", el).map(x => +x.dataset.i)));
+  });
+  return {
+    el, toks,
+    text: () => $$(".w.hl", el).map(x => x.textContent).join(" "),
+    selected: () => new Set($$(".w.hl", el).map(x => +x.dataset.i)),
+    showKey(on) { $$(".w", el).forEach(w => w.classList.toggle("kshow", on && toks[+w.dataset.i].k)); }
+  };
+}
+function timerWidget(label, secs) {
+  const el = h(`<div class="timer"><span>${label}</span><span class="tv">${fmt(secs)}</span><button class="btn sm ghost">▶ Bắt đầu</button></div>`);
+  let left = secs, iv = null; const tv = $(".tv", el), b = $("button", el);
+  b.onclick = () => {
+    if (iv) { clearInterval(iv); iv = null; left = secs; tv.textContent = fmt(left); el.classList.remove("run", "end"); b.textContent = "▶ Bắt đầu"; return; }
+    el.classList.add("run"); el.classList.remove("end"); b.textContent = "↺ Đặt lại";
+    iv = setInterval(() => { left--; tv.textContent = fmt(Math.max(0, left)); if (left <= 0) { clearInterval(iv); iv = null; el.classList.remove("run"); el.classList.add("end"); b.textContent = "↺ Đặt lại"; beep(); toast(`⏰ Hết giờ: ${label}`); left = secs; } }, 1000);
+  };
+  return el;
+}
+function fmt(s) { return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; }
+function beep() { try { const a = new (window.AudioContext || window.webkitAudioContext)(); const o = a.createOscillator(); const g = a.createGain(); o.connect(g); g.connect(a.destination); o.frequency.value = 880; g.gain.value = .15; o.start(); setTimeout(() => { o.stop(); a.close(); }, 600); } catch (e) {} }
+function tfInput(id) { return `<div class="tf" id="${id}"><label><input type="radio" name="${id}" value="T"><span>T</span></label><label><input type="radio" name="${id}" value="F"><span>F</span></label></div>`; }
+const radioVal = name => { const r = $(`input[name="${name}"]:checked`); return r ? r.value : ""; };
+function radioMark(groupSel, name, correct) {
+  const v = radioVal(name); $$(groupSel + " .opt").forEach(o => o.classList.remove("ok", "bad"));
+  const s = $(`${groupSel} input:checked`); if (s) s.closest(".opt").classList.add(v === correct ? "ok" : "bad");
+  return v === correct ? 1 : 0;
+}
+function insertAtCursor(ta, text) {
+  const s = ta.selectionStart ?? ta.value.length, e = ta.selectionEnd ?? ta.value.length;
+  const pre = ta.value.slice(0, s), add = (pre && !/\s$/.test(pre) ? " " : "") + text;
+  ta.value = pre + add + ta.value.slice(e); ta.selectionStart = ta.selectionEnd = s + add.length; ta.focus();
+  ta.dispatchEvent(new Event("input", { bubbles: true }));
+}
+
+// ===================== VOCABULARY BANK =====================
+const CATS = [
+  ["all", "🌐 Tất cả"], ["new", "🆕 Từ mới"], ["rev", "🔁 Ôn tập (trên lớp)"], ["cul", "🌏 Travel & culture"], ["hol", "🧳 Holidays & tourists"],
+  ["media", "📺 TV, films & learning"], ["eff", "⚖️ Effects of tourism"], ["phr", "💬 Useful phrases"], ["link", "🔗 Linking & spelling"], ["star", "★ Starred"]
+];
+const CAT_COL = { cul: "#0e9aa7", hol: "#ff7a59", media: "#6c5ce7", eff: "#e5484d", phr: "#f0a500", link: "#3f3cbb" };
+const TAGN = { S: "Speaking", W: "Writing", R: "Ôn tập" };
+let vCat = "all";
+const stars = new Set(JSON.parse(store.get("stars") || "[]"));
+function hlWord(ex, w) {
+  const lo = ex.toLowerCase();
+  if (w.includes(" ") && lo.includes(w.toLowerCase())) { const i = lo.indexOf(w.toLowerCase()); return esc(ex.slice(0, i)) + "<b>" + esc(ex.slice(i, i + w.length)) + "</b>" + esc(ex.slice(i + w.length)); }
+  const base = w.split(/[\s-]+/).sort((a, b) => b.length - a.length)[0];
+  if (!base || base.length < 4) return esc(ex);
+  const stem = base.length > 5 ? base.slice(0, base.length - 2) : base;
+  const re = new RegExp("\\b(" + stem.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "[a-z-]*)", "i");
+  return esc(ex).replace(re, "<b>$1</b>");
+}
+function vocabCard(v, idx) {
+  const tags = v.tags.split(" ").filter(Boolean).map(t => `<span class="tg tg-${t}">${TAGN[t]}</span>`).join("");
+  const senses = v.s.map(s => `<li><div class="def">${esc(s[0])}</div><div class="vi-s">→ ${esc(s[1])}</div>${s[2].map(e => `<div class="exs"><button class="say-mini" data-say="${esc(e)}" title="Nghe câu ví dụ">${ICON.spk}</button><span>${hlWord(e, v.w)}</span></div>`).join("")}</li>`).join("");
+  const c = h(`<article class="vcard" style="--cc:${CAT_COL[v.cat]}">
+    <div class="vtop"><div><h4 class="vword">${esc(v.w)}</h4><span class="vpos">${esc(v.pos)}</span></div><button class="star ${stars.has(v.w) ? "on" : ""}" title="Đánh dấu từ khó">★</button></div>
+    <div class="vipa">${esc(v.ipa)}</div>
+    <div class="vacts">
+      <button class="icon-btn" data-say="${esc(v.w)}" title="Nghe phát âm">${ICON.spk}</button>
+      <button class="icon-btn" data-say="${esc(v.w)}" data-slow="1" title="Nghe chậm">🐢</button>
+      <span class="vsep"></span>
+    </div>
+    <div class="vvi">${esc(v.vi)}</div>
+    <ol class="senses">${senses}</ol>
+    ${v.col.length ? `<div class="col">${v.col.map(x => `<span>${esc(x)}</span>`).join("")}</div>` : ""}
+    ${v.note ? `<div class="vnote">📝 ${esc(v.note)}</div>` : ""}
+    <div class="vtags">${tags}</div></article>`);
+  const rw = recWidget("v" + idx, { compact: true, cmp: v.w });
+  if (Rec.urls["v" + idx]) $$("button[data-play],button[data-cmp]", rw).forEach(b => { b.disabled = false; b.classList.add("ready"); });
+  $(".vacts", c).append(rw);
+  $(".star", c).onclick = ev => { ev.stopPropagation(); const b = ev.currentTarget; if (stars.has(v.w)) stars.delete(v.w); else stars.add(v.w); b.classList.toggle("on"); store.set("stars", JSON.stringify([...stars])); if (vCat === "star") renderVocab(); };
+  c.addEventListener("click", ev => { if (!ev.target.closest("button")) c.classList.toggle("reveal"); });
+  return c;
+}
+function inCat(v) {
+  if (vCat === "all") return true;
+  if (vCat === "star") return stars.has(v.w);
+  if (vCat === "rev") return v.tags.includes("R");
+  if (vCat === "new") return !v.tags.includes("R");
+  return v.cat === vCat;
+}
+function renderVocab() {
+  const q = norm($("#vSearch").value); const g = $("#vGrid"); g.innerHTML = ""; let n = 0;
+  VOCAB.forEach((v, i) => {
+    if (!inCat(v)) return;
+    if (q && !norm(v.w + " " + v.vi + " " + v.s.map(s => s[1]).join(" ")).includes(q)) return;
+    g.append(vocabCard(v, i)); n++;
+  });
+  $("#vCount").textContent = `Hiển thị ${n} / ${VOCAB.length} từ & cụm từ`;
+  if (!n) g.append(h(`<p style="color:var(--muted)">Không tìm thấy từ nào. ${vCat === "star" ? "Hãy nhấn ★ trên thẻ từ để đánh dấu." : ""}</p>`));
+}
+function buildVocab() {
+  const cats = $("#vCats");
+  CATS.forEach(([k, l]) => {
+    const cnt = k === "all" ? VOCAB.length : k === "star" ? "" : k === "rev" ? VOCAB.filter(v => v.tags.includes("R")).length : k === "new" ? VOCAB.filter(v => !v.tags.includes("R")).length : VOCAB.filter(v => v.cat === k).length;
+    const b = h(`<button class="chip ${k === "all" ? "on" : ""}">${l} ${cnt !== "" ? `<small style="opacity:.6">${cnt}</small>` : ""}</button>`);
+    b.onclick = () => { vCat = k; $$(".chip", cats).forEach(x => x.classList.remove("on")); b.classList.add("on"); renderVocab(); };
+    cats.append(b);
+  });
+  $("#vSearch").addEventListener("input", renderVocab);
+  $("#vHide").addEventListener("change", e => { $("#vGrid").classList.toggle("hide-mean", e.target.checked); $$(".vcard").forEach(c => c.classList.remove("reveal")); });
+  renderVocab();
+}
+
+// ===================== VOCABULARY PRACTICE =====================
+function buildPractice() {
+  const K = "vocab", m = $("#mount-practice");
+
+  // P1 – Match meanings
+  const p1 = [["appreciate", "trân trọng, đánh giá cao"], ["ignorant", "thiếu hiểu biết"], ["prospect", "viễn cảnh, triển vọng"], ["first-hand", "trực tiếp, tận mắt"], ["stereotype", "định kiến, khuôn mẫu"], ["glimpse", "cái nhìn thoáng qua"], ["compete", "cạnh tranh"], ["look up to", "kính trọng, ngưỡng mộ"], ["unfamiliar", "lạ lẫm, không quen"], ["misleading", "gây hiểu lầm"]];
+  const p1opts = [...p1.map(x => x[1])].sort((a, b) => a.localeCompare(b, "vi"));
+  let c = exCard(K, "1", "Match the words with their meanings", "Chọn nghĩa tiếng Việt đúng cho mỗi từ. Nhấn 🔊 để nghe từ.", {
+    check: () => { let s = 0; p1.forEach((p, i) => { s += mark($("#p1_" + i), $("#p1_" + i).value === p[1]); }); return [s, p1.length]; },
+    key: p1.map((p, i) => `${i + 1}. ${p[0]} = <b>${p[1]}</b>`).join(" · ")
+  });
+  const g1 = h(`<div class="grid2" style="gap:4px 18px"></div>`);
+  p1.forEach((p, i) => {
+    g1.append(h(`<div class="row-q"><span class="n">${i + 1}</span><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><b style="min-width:110px">${p[0]}</b><button class="say-mini" data-say="${p[0]}">${ICON.spk}</button><select class="inp" id="p1_${i}" style="flex:1;min-width:180px"><option value="">— chọn nghĩa —</option>${p1opts.map(o => `<option>${o}</option>`).join("")}</select></div></div>`));
+    item(K, `P1 – ${p[0]}`, () => $("#p1_" + i).value);
+  });
+  c.body.append(g1); m.append(c);
+
+  // P2 – Which meaning?
+  const p2 = [
+    ["I really <b>appreciate</b> your help with my homework.", ["nhận ra giá trị, trân trọng", "biết ơn, cảm kích", "hiểu rõ mức độ nghiêm trọng"], 1],
+    ["Swimming with dolphins was an amazing <b>experience</b>.", ["kinh nghiệm (không đếm được)", "một trải nghiệm (đếm được)", "trải qua (động từ)"], 1],
+    ["The government has <b>relaxed</b> visa rules for tourists.", ["nghỉ ngơi, thư giãn", "bình tĩnh lại", "nới lỏng (luật lệ)"], 2],
+    ["The bank charges 5% <b>interest</b> on the loan.", ["sự quan tâm", "sở thích", "tiền lãi"], 2],
+    ["My brother has only two <b>faults</b>.", ["tật xấu, khuyết điểm", "lỗi (trách nhiệm)", "hỏng hóc máy móc"], 0],
+    ["Some tourists are so <b>ignorant</b> – they shout at the waiters.", ["thiếu hiểu biết", "thô lỗ, bất lịch sự"], 1],
+    ["Speaking English well improves your job <b>prospects</b>.", ["khả năng điều gì xảy ra", "viễn cảnh, ý nghĩ về tương lai", "triển vọng thành công, nghề nghiệp"], 2],
+    ["The homestay gave us a <b>glimpse</b> into village life.", ["cái nhìn thoáng qua bằng mắt", "sự hình dung sơ lược về điều gì"], 1]
+  ];
+  c = exCard(K, "2", "Which meaning?", "Nhiều từ có nhiều nghĩa. Chọn nghĩa đúng của từ in đậm trong mỗi câu. (Xem lại các nghĩa 1, 2, 3 trên thẻ từ vựng.)", {
+    check: () => { let s = 0; p2.forEach((p, i) => { s += radioMark("#p2_" + i, "p2_" + i, String(p[2])); }); return [s, p2.length]; },
+    key: p2.map((p, i) => `${i + 1}. <b>${p[1][p[2]]}</b>`).join(" · ")
+  });
+  p2.forEach((p, i) => {
+    c.body.append(h(`<div class="row-q"><span class="n">${i + 1}</span><div><div style="margin-bottom:4px">${p[0]} <button class="say-mini" data-say="${esc(p[0].replace(/<\/?b>/g, ""))}">${ICON.spk}</button></div><div id="p2_${i}" style="display:flex;flex-wrap:wrap;gap:0 8px">${p[1].map((o, j) => `<label class="opt" style="flex:1 1 200px"><input type="radio" name="p2_${i}" value="${j}"><span>${o}</span></label>`).join("")}</div></div></div>`));
+    item(K, `P2 – ${i + 1}`, () => { const v = radioVal("p2_" + i); return v === "" ? "" : p[1][+v]; });
+  });
+  m.append(c);
+
+  // P3 – Word stress
+  const p3 = [["appreciate", ["ap", "pre", "ci", "ate"], 1], ["culture", ["cul", "ture"], 0], ["documentary", ["doc", "u", "men", "ta", "ry"], 2], ["atmosphere", ["at", "mos", "phere"], 0], ["environmental", ["en", "vi", "ron", "men", "tal"], 3], ["perspective", ["per", "spec", "tive"], 1], ["community", ["com", "mu", "ni", "ty"], 1], ["unfortunately", ["un", "for", "tu", "nate", "ly"], 1], ["consequently", ["con", "se", "quent", "ly"], 0], ["ignorant", ["ig", "no", "rant"], 0]];
+  const stSel = JSON.parse(store.get("stress") || "{}");
+  c = exCard(K, "3", "Word stress · Trọng âm", "Nghe từ, rồi nhấn vào âm tiết được nhấn mạnh (stressed syllable). Sau khi kiểm tra, ghi âm và tự so sánh với giọng mẫu.", {
+    check: () => { let s = 0; p3.forEach((p, i) => { const row = $("#p3_" + i); $$(".syl", row).forEach(b => b.classList.remove("ok", "bad", "ans")); const v = stSel[i]; if (v !== undefined) { const b = $(`.syl[data-s="${v}"]`, row); b.classList.add(v === p[2] ? "ok" : "bad"); } if (v !== p[2]) $(`.syl[data-s="${p[2]}"]`, row).classList.add("ans"); s += v === p[2] ? 1 : 0; }); return [s, p3.length]; },
+    key: p3.map((p, i) => `${i + 1}. ${p[1].map((x, j) => j === p[2] ? `<b>${x.toUpperCase()}</b>` : x).join("·")}`).join(" &nbsp; ")
+  });
+  const g3 = h(`<div class="grid2" style="gap:4px 18px"></div>`);
+  p3.forEach((p, i) => {
+    const row = h(`<div class="row-q"><span class="n">${i + 1}</span><div id="p3_${i}" style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><button class="say-mini" data-say="${p[0]}">${ICON.spk}</button><div class="syls">${p[1].map((x, j) => `<button type="button" class="syl ${stSel[i] === j ? "on" : ""}" data-s="${j}">${x}</button>`).join("")}</div></div></div>`);
+    $(".syls", row).addEventListener("click", e => { const b = e.target.closest(".syl"); if (!b) return; stSel[i] = +b.dataset.s; store.set("stress", JSON.stringify(stSel)); $$(".syl", row).forEach(x => x.classList.remove("on", "ok", "bad", "ans")); b.classList.add("on"); });
+    $("div[id]", row).append(recWidget("p3r" + i, { compact: true, cmp: p[0] }));
+    g3.append(row);
+    item(K, `P3 – ${p[0]}`, () => stSel[i] === undefined ? "" : p[1].map((x, j) => j === stSel[i] ? x.toUpperCase() : x).join("-"));
+  });
+  c.body.append(g3, h(`<p class="tip"><b>Mẹo:</b> Từ đuôi <b>-tion, -ic, -ity, -ial</b> thường nhấn vào âm tiết <b>ngay trước</b> đuôi: desti<b>NA</b>tion, com<b>MU</b>nity, environ<b>MEN</b>tal.</p>`));
+  m.append(c);
+
+  // P4 – Listen & spell
+  const p4 = [["ignorant", "People were ignorant of the world beyond their homes."], ["century", "At the beginning of the last century, few people travelled."], ["nowadays", "Nowadays everybody travels abroad."], ["although", "Although it was cheap, the hotel was clean."], ["unfortunately", "Unfortunately, tourists show little interest in the local culture."], ["documentary", "I watched a documentary about Japan."], ["atmosphere", "I loved the atmosphere of the night market."], ["stereotype", "Films often show a stereotype of foreign people."], ["conclusion", "Write a short conclusion."], ["opinion", "In my opinion, travel is important."]];
+  c = exCard(K, "4", "Listen and spell · Nghe và viết", "Nhấn 🔊 để nghe từ → câu ví dụ → từ. Viết đúng chính tả từ em nghe được.", {
+    check: () => { let s = 0; p4.forEach((p, i) => { s += mark($("#p4_" + i), norm($("#p4_" + i).value) === p[0]); }); return [s, p4.length]; },
+    key: p4.map((p, i) => `${i + 1} <b>${p[0]}</b>`).join(" · ")
+  });
+  const g4 = h(`<div class="grid2" style="gap:4px 18px"></div>`);
+  p4.forEach((p, i) => { g4.append(h(`<div class="row-q"><span class="n">${i + 1}</span><div style="display:flex;gap:8px;align-items:center"><button class="icon-btn" data-say="${p[0]}. ${esc(p[1])} ${p[0]}." title="Nghe">${ICON.spk}</button><input class="inp" id="p4_${i}" placeholder="…" autocomplete="off" spellcheck="false"></div></div>`)); item(K, `P4 – ${i + 1}`, () => $("#p4_" + i).value); });
+  c.body.append(g4); m.append(c);
+
+  // P5 – Gap fill
+  const p5 = [["Travelling helps us to ____ other cultures.", ["appreciate"]], ["Before mass tourism, many people were ____ of the world beyond their homes.", ["ignorant"]], ["I watched a ____ about Japan and learnt a lot about its history.", ["documentary"]], ["Films sometimes show ____ of foreign people that are not true.", ["stereotypes", "stereotype"]], ["You can't feel the ____ of a busy night market by watching TV.", ["atmosphere"]], ["Visiting a country gives you ____ experience of its culture.", ["first-hand", "first hand", "firsthand"]], ["Small, independent shops struggle to ____ with big hotel chains.", ["compete"]], ["A recent ____ shows that most holidaymakers never leave their resort.", ["survey"]], ["Some tourists find the ____ of eating unfamiliar food frightening.", ["prospect"]], ["The best way to learn a language is to ____ yourself in the culture.", ["immerse"]]];
+  c = exCard(K, "5", "Complete the sentences", "Điền một từ trong ngân hàng từ vào chỗ trống.", {
+    check: () => { let s = 0; p5.forEach((p, i) => { s += mark($("#p5_" + i), p[1].includes(norm($("#p5_" + i).value))); }); return [s, p5.length]; },
+    key: p5.map((p, i) => `${i + 1}. <b>${p[1][0]}</b>`).join(" · ")
+  });
+  c.body.append(h(`<div class="wordbank">${["appreciate", "atmosphere", "compete", "documentary", "first-hand", "ignorant", "immerse", "prospect", "stereotypes", "survey"].map(w => `<span>${w}</span>`).join("")}</div>`));
+  p5.forEach((p, i) => { const parts = p[0].split("____"); c.body.append(h(`<div class="row-q"><span class="n">${i + 1}</span><div>${esc(parts[0])}<input class="inp inl" id="p5_${i}" autocomplete="off">${esc(parts[1])}</div></div>`)); item(K, `P5 – ${i + 1}`, () => $("#p5_" + i).value); });
+  m.append(c);
+
+  // P6 – Collocations
+  const p6 = [["We need to ____ an effort to meet local people.", ["make", "do", "take"], "make"], ["More Vietnamese students study ____ these days.", ["abroad", "to abroad", "in abroad"], "abroad"], ["They show little interest ____ the local culture.", ["in", "on", "for"], "in"], ["The town is at risk ____ losing its identity.", ["of", "to", "for"], "of"], ["Small shops struggle to compete ____ big companies.", ["against", "at", "to"], "against"], ["Big hotel ____ are moving into the area.", ["chains", "lines", "rows"], "chains"], ["The best way to learn is to immerse yourself ____ the culture.", ["in", "on", "at"], "in"], ["Visiting gives you first-hand ____ of the culture.", ["experience", "experiences", "experiencing"], "experience"], ["Many people go to the beach just to get a ____.", ["suntan", "sunrise", "sunlight"], "suntan"], ["Tourists can take a guided ____ of the old town.", ["tour", "travel", "journey"], "tour"]];
+  c = exCard(K, "6", "Collocations · Từ đi kèm", "Chọn từ đúng để tạo cụm từ tự nhiên.", {
+    check: () => { let s = 0; p6.forEach((p, i) => { s += mark($("#p6_" + i), $("#p6_" + i).value === p[2]); }); return [s, p6.length]; },
+    key: p6.map((p, i) => `${i + 1}. <b>${p[2]}</b>`).join(" · ")
+  });
+  p6.forEach((p, i) => { const parts = p[0].split("____"); c.body.append(h(`<div class="row-q"><span class="n">${i + 1}</span><div>${esc(parts[0])}<select class="inp inl" id="p6_${i}" style="min-width:120px"><option value="">…</option>${p[1].map(o => `<option>${o}</option>`).join("")}</select>${esc(parts[1])}</div></div>`)); item(K, `P6 – ${i + 1}`, () => $("#p6_" + i).value); });
+  m.append(c);
+
+  // P7 – Speak & check
+  const p7 = [["appreciate other cultures", "/əˈpriːʃieɪt ˈʌðə ˈkʌltʃəz/"], ["a frightening prospect", "/ə ˈfraɪtnɪŋ ˈprɒspekt/"], ["first-hand experience", "/ˌfɜːst ˈhænd ɪkˈspɪəriəns/"], ["a misleading documentary", "/ə ˌmɪsˈliːdɪŋ ˌdɒkjuˈmentri/"], ["the atmosphere of the market", "/ði ˈætməsfɪər əv ðə ˈmɑːkɪt/"], ["cultural stereotypes", "/ˈkʌltʃərəl ˈsteriətaɪps/"], ["environmental problems", "/ɪnˌvaɪrənˈmentl ˈprɒbləmz/"], ["unfortunately", "/ʌnˈfɔːtʃənətli/"]];
+  const spk = JSON.parse(store.get("spk") || "{}");
+  c = exCard(K, "7", "Speak and check · Luyện phát âm", "① Nhấn 🔊 nghe mẫu → ② 🎙️ ghi âm, ▶️ nghe lại, ⇄ so sánh → ③ Nhấn <b>🗣️ Máy chấm</b> và nói to cụm từ. Máy sẽ nhận diện xem em nói có rõ không (cần Chrome/Edge và cho phép micro).", {
+    check: () => [p7.filter((_, i) => spk[i] && spk[i].ok).length, p7.length]
+  });
+  p7.forEach((p, i) => {
+    const row = h(`<div class="spk-row"><div class="spk-txt">${i + 1}. ${p[0]}<small>${p[1]}</small></div><button class="icon-btn" data-say="${p[0]}" title="Nghe mẫu">${ICON.spk}</button><button class="icon-btn" data-say="${p[0]}" data-slow="1" title="Nghe chậm">🐢</button></div>`);
+    row.append(recWidget("p7r" + i, { compact: true, cmp: p[0] }));
+    const ab = h(`<button type="button" class="btn-asr">🗣️ Máy chấm</button>`);
+    const res = h(`<div class="spk-res"></div>`);
+    const showRes = r => { if (!r) return; res.className = "spk-res " + (r.ok ? "ok" : "bad"); res.textContent = r.ok ? `✓ Tốt lắm! Máy nghe được: “${r.heard}”` : `✗ Máy nghe được: “${r.heard}”. Nghe mẫu và thử lại nhé!`; };
+    showRes(spk[i]);
+    ab.onclick = () => {
+      if (ab.classList.contains("listening")) return;
+      speechSynthesis && speechSynthesis.cancel();
+      ab.classList.add("listening"); ab.textContent = "🎧 Đang nghe… hãy nói"; res.textContent = "";
+      const done = () => { ab.classList.remove("listening"); ab.textContent = "🗣️ Máy chấm"; };
+      listen(alts => { done(); const [sc, heard] = matchScore(p[0], alts); const prev = spk[i]; spk[i] = { heard, ok: sc >= 0.75 || (prev && prev.ok) }; if (sc >= 0.75) spk[i].heard = heard; store.set("spk", JSON.stringify(spk)); showRes(sc >= 0.75 ? spk[i] : { heard, ok: false }); },
+        err => { done(); if (err !== "unsupported") res.className = "spk-res bad", res.textContent = err === "no-speech" ? "Máy chưa nghe thấy gì. Em nói to hơn và thử lại nhé." : "Chưa chấm được (" + err + "). Thử lại nhé."; });
+    };
+    row.append(ab, res); c.body.append(row);
+    item(K, `P7 – ${p[0]}`, () => spk[i] ? `${spk[i].ok ? "✓" : "✗"} (máy nghe: ${spk[i].heard})` : "");
+  });
+  c.body.append(h(`<p class="tip"><b>Lưu ý:</b> Máy chấm chỉ kiểm tra máy có <i>hiểu</i> em nói gì không, chưa chấm được từng âm. Hãy tự nghe lại bản ghi và so sánh trọng âm, âm cuối (<i>-s, -t, -ks</i>) với giọng mẫu.</p>`));
+  m.append(c);
+
+  // P8 – Use it
+  c = exCard(K, "8", "Use it! · Chuẩn bị ý cho bài Essay", "Viết 5 câu về chủ đề <i>xem TV/phim so với đi du lịch thật</i>. Mỗi câu dùng ít nhất 1 từ mới. Viết HOA từ mới (ví dụ: A DOCUMENTARY can only give us a GLIMPSE of a country.).");
+  c.body.append(h(`<textarea class="inp" id="p8" rows="6" placeholder="1. …&#10;2. …&#10;3. …&#10;4. …&#10;5. …"></textarea>`));
+  item(K, "P8 – Câu tự viết", () => $("#p8").value);
+  m.append(c, submitBar(K, "(Bản ghi âm không gửi qua form. Nếu cô yêu cầu, em tải bản ghi và gửi qua Teams.)"));
+}
+
+// ===================== WRITING =====================
+function buildWriting() {
+  const K = "writing", m = $("#mount-writing");
+  m.append(h(`<h3 class="part">Analysing the task (Ex 1–4)</h3>`));
+
+  // Ex1
+  const H1 = hiliter("w1", "Some people say that [[travel helps us to appreciate other cultures.]] [[How true]] is this statement? Do you think that [[people who travel a lot]] [[appreciate other cultures more]] than [[those who stay at home?]]");
+  let c = exCard(K, "1", "Underline the key ideas", "Nhấn vào các từ để gạch chân ý chính của đề. Vì sao? → Để hiểu đúng đề và trả lời đủ mọi ý.", {
+    key: "Gợi ý: <b>travel helps us to appreciate other cultures · How true · people who travel a lot · appreciate other cultures more · those who stay at home</b><br>Đề có <b>2 câu hỏi</b>: (1) How true is this statement? (2) Do people who travel a lot appreciate other cultures more than those who stay at home?"
+  });
+  const tb = h(`<div class="task-box"><span class="lbl">Writing task</span><p>Write about the following topic.</p></div>`);
+  tb.append(H1.el, h(`<p>Give reasons for your answers and include any relevant examples from your own experience.</p>`), h(`<p>Write at least 250 words.</p>`));
+  c.body.append(tb);
+  const kb1 = h(`<button class="btn sm ghost">🟢 So sánh với gợi ý</button>`); let on1 = false; kb1.onclick = () => { on1 = !on1; H1.showKey(on1); }; c.foot.prepend(kb1);
+  item(K, "Ex1 – Underlined", () => H1.text());
+  m.append(c);
+
+  // Ex2 T/F
+  const tf = [["The main topic is about what other cultures are like.", "F", "Chủ đề là du lịch có giúp ta trân trọng văn hoá khác không, không phải miêu tả văn hoá."], ["I must say whether or not I agree with the statement.", "T", "“How true is this statement?” = em đồng ý đến mức nào."], ["I must talk about the benefits of staying at home.", "F", "Chỉ cần so sánh người hay đi du lịch với người ở nhà, không bắt buộc nói lợi ích của việc ở nhà."], ["I should say why I have a certain opinion about the subject.", "T", "Give reasons for your answers."], ["I should support my ideas with reasons and examples.", "T", "Give reasons… include any relevant examples."], ["I should write in detail about a holiday or trip I have taken.", "F", "Chỉ dùng trải nghiệm làm ví dụ ngắn, không kể chi tiết cả chuyến đi."], ["I can write more than 250 words.", "T", "“At least 250 words” = tối thiểu 250 từ."]];
+  c = exCard(K, "2", "True or False?", "Are these statements about the Writing task in Exercise 1 true (T) or false (F)?", {
+    check: () => { let s = 0; tf.forEach((t, i) => { const el = $("#w2_" + i); const ok = radioVal("w2_" + i) === t[1]; el.classList.remove("ok", "bad"); el.classList.add(ok ? "ok" : "bad"); s += ok; }); return [s, tf.length]; },
+    key: tf.map((t, i) => `${i + 1} <b>${t[1]}</b> – ${t[2]}`).join("<br>")
+  });
+  tf.forEach((t, i) => { c.body.append(h(`<div class="row-q"><span class="n">${i + 1}</span><div style="display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap"><span>${t[0]}</span>${tfInput("w2_" + i)}</div></div>`)); item(K, `Ex2 – ${i + 1}`, () => radioVal("w2_" + i)); });
+  m.append(c);
+
+  // Ex3 Matching
+  const firsts = [["Introduction", "Before mass tourism made overseas travel available to everyone, people were rather ignorant of the world beyond their homes. For many, this changed when they began to travel."], ["First main paragraph", "However, for others, their views remained unchanged. One reason for this was that they did not actually <i>experience</i> the culture of the country they were visiting. In many cases, this was because they were not interested in it."], ["Second main paragraph", "Unfortunately, this is still true today. In my country, the main reason many people go abroad is to get a suntan and go swimming in the sea. They show little interest in the local people or their way of life."]];
+  const seconds = { A: "They simply wanted to go somewhere where they could relax and enjoy some warm weather. In other cases, they found the thought of experiencing the culture a frightening prospect, especially if it was very different from their own.", B: "Consequently, they learn no more about the country they are in than people who stay at home. A recent survey of holidaymakers indicates that 76% did not leave their hotel or resort unless they went on a guided tour.", C: "They learnt a lot about other cultures, and benefited from personally experiencing them. As a result, they returned home having a much greater appreciation and understanding of other cultures." };
+  const ans3 = ["C", "A", "B"];
+  c = exCard(K, "3", "Match the paragraph halves", "Here are the first three paragraphs of a sample answer. Match the first part of each paragraph (1–3) with its second part (A–C). Gợi ý: chú ý từ nối đầu câu (<i>They…, Consequently…, As a result…</i>).", {
+    check: () => { let s = 0; ans3.forEach((a, i) => { s += mark($("#w3_" + i), $("#w3_" + i).value === a); }); return [s, 3]; },
+    key: "1 <b>C</b> · 2 <b>A</b> · 3 <b>B</b><br>" + ans3.map((a, i) => `<p style="margin:8px 0"><b>${i + 1}. ${firsts[i][0]}</b><br>${firsts[i][1]} <u>${seconds[a]}</u></p>`).join("") +
+      "<small>Vì sao? <b>C</b> tiếp nối “For many, this changed…” (họ học được nhiều điều). <b>A</b> giải thích “they were not interested” (họ chỉ muốn nghỉ ngơi). <b>B</b> nêu <i>kết quả</i> (Consequently) của việc không quan tâm đến người dân địa phương.</small>"
+  });
+  firsts.forEach((f, i) => {
+    c.body.append(h(`<div class="para-card"><span class="pn">${i + 1}</span><span class="pl">${f[0]}</span><p style="margin:6px 0 0">${f[1]}</p><div class="match-row"><b>→ Second part:</b><select class="inp" id="w3_${i}"><option value="">— A / B / C —</option><option>A</option><option>B</option><option>C</option></select></div></div>`));
+    item(K, `Ex3 – Para ${i + 1}`, () => $("#w3_" + i).value);
+  });
+  c.body.append(h(`<h4 style="margin:16px 0 6px">Second parts</h4>`));
+  Object.entries(seconds).forEach(([k, v]) => c.body.append(h(`<div class="para-card"><span class="pn" style="background:var(--indigo)">${k}</span>${v}</div>`)));
+  m.append(c);
+
+  // Ex4 Conclusion
+  const concl = [["A", "I believe, therefore, that everyone who travels learns something about the local culture. They do not even have to leave their hotel to do this. They can learn as much about the local people and their way of life by just sitting on the beach as they can by going out and exploring."], ["B", "In my view, those who stay at home probably learn much more about foreign cultures than those who travel. This is because they can do it in an environment that they feel comfortable in. It is no longer necessary to travel in order to learn about the world."], ["C", "In my opinion, therefore, travel can help us to appreciate other cultures. However, we need to make an effort to do so, and this involves leaving the comfort of our hotel and going into the community. Unfortunately, it seems that too few people are prepared to do this."], ["D", "In conclusion, not everyone who travels appreciates the local culture. Another reason for this may be that they do not want to experience anything that is unfamiliar. They want things to be the way that they are in their home country, except with better weather."]];
+  c = exCard(K, "4", "Choose the best conclusion", "The sample answer above has no conclusion. Choose the best conclusion from the four below and give your reasons.", {
+    check: () => [radioMark("#w4", "w4", "C"), 1],
+    key: "<b>C</b> là kết bài tốt nhất: nêu quan điểm (<i>In my opinion, therefore…</i>), <b>liên kết các ý</b> trong bài (du lịch có thể giúp, nhưng phải rời khách sạn và đi vào cộng đồng) và có lời khuyên/nhận xét.<br><b>A</b> ✗ mâu thuẫn với thân bài (ngồi trên bãi biển cũng học được văn hoá).<br><b>B</b> ✗ đưa ra quan điểm mới, ngược với bài (ở nhà học được nhiều hơn).<br><b>D</b> ✗ có từ kết luận nhưng lại đưa ra <b>ý mới</b> (<i>Another reason…</i>)."
+  });
+  c.body.append(h(`<div id="w4">${concl.map(o => `<label class="opt"><input type="radio" name="w4" value="${o[0]}"><span><b>${o[0]}</b> ${esc(o[1])}</span></label>`).join("")}</div>`));
+  c.body.append(h(`<label class="q"><span>Reasons for your choice · Vì sao em chọn?</span><textarea class="inp" id="w4r" rows="3" placeholder="I think … is the best because … Conclusion … is not good because …"></textarea></label>`));
+  c.body.append(h(`<div class="tip"><b>Extension: Discourse markers.</b> Tìm trong bài mẫu (Ex 3) và kết bài (Ex 4) các từ/cụm từ để: ① đưa ra lý do ② nêu kết quả ③ nêu ý đối lập ④ nêu ý kiến.<br><small>Gợi ý: ① One reason for this was that…, This is because… ② Consequently, As a result, therefore ③ However, Unfortunately ④ In my opinion, In my view, I believe</small></div>`));
+  item(K, "Ex4 – Choice", () => radioVal("w4")); item(K, "Ex4 – Reasons", () => $("#w4r").value);
+  m.append(c, submitBar(K));
+
+  // ---------- ESSAY ----------
+  const E = "essay";
+  m.append(h(`<h3 class="part">Write your essay (Ex 5)</h3>`));
+  c = exCard(E, "5a", "Understand & plan", "Gạch chân ý chính trong đầu, đọc Idea bank, rồi lập dàn ý trước khi viết.");
+  c.body.append(h(`<div class="task-box"><span class="lbl">Writing task</span><p>Write about the following topic.</p><p><i>Some people say that you can learn more about another country by watching television programmes and films about it than by actually visiting it.</i></p><p><i><b>How true is this statement? Is there anything you can learn about another country by visiting it that you cannot learn by watching programmes and films about it?</b></i></p><p>Give reasons for your answers and include any relevant examples from your own experience. Write at least 250 words.</p></div>`));
+  c.body.append(h(`<p class="tip"><b>Hai câu hỏi:</b> ① <i>How true…?</i> → TV/phim dạy được gì, hạn chế gì, em đồng ý đến mức nào. ② <i>Is there anything…?</i> → những điều <b>chỉ</b> học được khi đến tận nơi. Có thể dùng ý của bài mẫu Ex 3: nếu chỉ ở trong khách sạn thì đi du lịch cũng không học được gì!</p>`));
+  c.body.append(h(`<div class="grid2">
+    <div class="idea"><h5>📺 TV &amp; films CAN teach us…</h5><ul><li>history and facts (a <i>documentary</i> with experts)</li><li>famous sights and <i>landscapes</i></li><li>places that are too far, expensive or dangerous to visit</li><li>listening to the language and accents</li><li>cheap, safe and <i>comfortable</i> – learn at home</li></ul></div>
+    <div class="idea"><h5>⚠️ But TV &amp; films…</h5><ul><li>are edited; show only the beautiful side</li><li>can be <i>misleading</i>; show <i>stereotypes</i></li><li>give only a <i>glimpse</i> of a country</li><li>you cannot <i>interact</i> or ask questions</li><li>no smells, tastes, weather or feelings</li></ul></div>
+    <div class="idea"><h5>✈️ Only by visiting can you…</h5><ul><li>feel the <i>atmosphere</i> (markets, festivals)</li><li>taste <i>authentic</i> food, smell, hear the city</li><li>talk to local people → a new <i>perspective</i></li><li>see everyday life (buses, prices, manners)</li><li>have <i>first-hand</i>, unexpected experiences</li><li>become more <i>independent</i> and confident</li></ul></div>
+    <div class="idea"><h5>🔗 Link to the sample answer</h5><ul><li>Visiting only helps if we <i>make an effort</i> to leave the hotel</li><li>Many holidaymakers only want a <i>suntan</i></li><li>Survey: 76% did not leave their resort</li><li>→ “Travel <i>can</i> teach more, but only if…”</li></ul></div>
+  </div>`));
+  c.body.append(h(`<h4 style="margin:16px 0 4px">🗂️ Plan</h4>`));
+  c.body.append(h(`<div class="plan-grid">
+    <label class="q"><span>Introduction</span><textarea class="inp" id="e_p0" rows="3" placeholder="Paraphrase the statement + my opinion (partly true?)"></textarea></label>
+    <label class="q"><span>Body 1 – How true?</span><textarea class="inp" id="e_p1" rows="3" placeholder="What TV/films can teach + their limits + example"></textarea></label>
+    <label class="q"><span>Body 2 – What can we learn only by visiting?</span><textarea class="inp" id="e_p2" rows="3" placeholder="Atmosphere, people, food… + my own experience"></textarea></label>
+    <label class="q"><span>Conclusion</span><textarea class="inp" id="e_p3" rows="3" placeholder="Link the points + my view / recommendation"></textarea></label></div>`));
+  [["e_p0", "Plan – Intro"], ["e_p1", "Plan – Body 1"], ["e_p2", "Plan – Body 2"], ["e_p3", "Plan – Conclusion"]].forEach(([id, l]) => item(E, l, () => $("#" + id).value));
+  m.append(c);
+
+  c = exCard(E, "5b", "Write your essay", "Viết ít nhất 250 từ trong khoảng 40 phút. Nhấn vào cụm từ gợi ý để chèn vào bài. Viết xong nhấn <b>🔍 Tự soát bài</b>.");
+  const tw = h(`<div class="timers"></div>`); tw.append(timerWidget("⏱ Writing time", 40 * 60)); c.body.append(tw);
+  const starters = ["Nowadays, there are many television programmes and films about other countries.", "In my opinion, this statement is only partly true.", "On the one hand,", "Firstly,", "Secondly,", "For example,", "However,", "On the other hand,", "There are some things which you can only learn by visiting a country.", "When I visited …, I", "As a result,", "In conclusion,", "Therefore, I believe that"];
+  const st = h(`<div class="starters"></div>`);
+  starters.forEach(s => { const b = h(`<button type="button" class="chip">${esc(s)}</button>`); b.onclick = () => insertAtCursor($("#e_essay"), s + " "); st.append(b); });
+  c.body.append(h(`<div style="font-weight:700;font-size:14px;color:var(--ink2)">✨ Useful language (nhấn để chèn):</div>`), st);
+  c.body.append(h(`<textarea class="inp" id="e_essay" rows="18" placeholder="Write your essay here… (Xuống dòng trống giữa các đoạn)"></textarea>`));
+  const wcRow = h(`<div style="display:flex;gap:10px;align-items:center;margin-top:8px;flex-wrap:wrap"><span class="wc" id="e_wc">0 words</span><button type="button" class="btn sm indigo" id="e_chk">🔍 Tự soát bài</button></div>`);
+  c.body.append(wcRow);
+  const scBox = h(`<div class="selfcheck hidden"></div>`); c.body.append(scBox);
+  const upd = () => { const n = ($("#e_essay").value.trim().match(/\S+/g) || []).length; const w = $("#e_wc"); w.textContent = `${n} words`; w.classList.toggle("okc", n >= 250); };
+  c.body.addEventListener("input", e => { if (e.target.id === "e_essay") upd(); });
+  setTimeout(upd, 50);
+  $("#e_chk", wcRow).onclick = () => { scBox.classList.remove("hidden"); scBox.innerHTML = selfCheck($("#e_essay").value); };
+  item(E, "Word count", () => { const n = ($("#e_essay").value.trim().match(/\S+/g) || []).length; return n ? n + " words" : ""; });
+  item(E, "ESSAY", () => $("#e_essay").value);
+  const mb = h(`<button class="btn sm ghost" disabled>🔒 Bài mẫu (mở sau khi nộp bài)</button>`);
+  const me = h(`<div class="key model-essay"><div class="legend"><span class="lk">linking words</span><span class="rc">relative clauses</span></div>
+  <p><span class="lk">Nowadays</span>, there are many television programmes and films about other countries, so some people believe that watching them teaches us more than actually travelling there. <span class="lk">In my opinion</span>, this statement is only partly true, because there are some things <span class="rc">that we can only learn by visiting a place ourselves</span>.</p>
+  <p><span class="lk">On the one hand</span>, programmes and films can teach us a lot. <span class="lk">Firstly</span>, a good documentary gives us information <span class="rc">which a tourist might never find</span>, such as the history of a country or the lives of people in remote areas. <span class="lk">Secondly</span>, it is cheap and comfortable. <span class="lk">For example</span>, I have never been to Japan, but I learnt a lot about its food and festivals from a documentary series <span class="rc">that I watched last year</span>. <span class="lk">However</span>, films do not always show the real country. They are edited, and they sometimes show stereotypes or only the beautiful side of a place.</p>
+  <p><span class="lk">On the other hand</span>, visiting a country gives us first-hand experience <span class="rc">that a screen cannot give</span>. When I visited Huế with my family, I could smell the incense in the pagodas, taste the spicy food and feel the peaceful atmosphere of the old citadel. Most importantly, I talked to local people <span class="rc">who told me stories about their lives</span>. This helped me to understand their way of life much better than any programme. Of course, this only happens if tourists make an effort to leave their hotel and explore.</p>
+  <p><span class="lk">In conclusion</span>, television programmes and films are a useful way to learn facts about another country, but they cannot replace the real experience of being there. <span class="lk">Therefore</span>, I believe the best way to appreciate another culture is to learn about it on screen first and then visit it in person.</p>
+  <p style="color:var(--muted);font-size:13px">≈ 310 words</p></div>`);
+  mb.onclick = () => { me.classList.toggle("show"); };
+  c.foot.append(mb); c.append(me);
+  const unlock = () => { mb.disabled = false; mb.textContent = "📖 Xem bài mẫu"; };
+  document.addEventListener("submitted", e => { if (e.detail === "essay") unlock(); });
+  if (JSON.parse(store.get("done") || "[]").includes("essay")) unlock();
+  m.append(c, submitBar(E, "Nhớ kiểm tra đủ 250 từ và dùng 🔍 Tự soát bài trước khi nộp."));
+}
+
+function selfCheck(text) {
+  const t = text.trim(), lo = " " + norm(t) + " ";
+  const words = (t.match(/\S+/g) || []).length;
+  const paras = t.split(/\n\s*\n/).filter(p => p.trim()).length || (t ? t.split(/\n/).filter(p => p.trim()).length : 0);
+  const rel = (lo.match(/\s(who|which|where|whose)(?=\s)/g) || []).length + (lo.match(/\s(things|something|places|people|experience|information|series|country|city|films|programmes)\sthat(?=\s)/g) || []).length;
+  const linkList = ["firstly", "secondly", "finally", "however", "on the other hand", "on the one hand", "for example", "for instance", "therefore", "as a result", "consequently", "although", "in my opinion", "in my view", "in conclusion", "nowadays", "moreover", "in addition", "unfortunately", "first of all"];
+  const links = linkList.filter(l => lo.includes(" " + l + " "));
+  const bad = { centry: "century", nowdays: "nowadays", althought: "although", therfore: "therefore", unfortunatly: "unfortunately", probelm: "problem", probelms: "problems", finaly: "finally", conclucion: "conclusion", oppinion: "opinion", enviroment: "environment", enviromental: "environmental", goverment: "government", wich: "which", beatiful: "beautiful", beautifull: "beautiful", untill: "until", belive: "believe", foriegn: "foreign", experiance: "experience", documentry: "documentary", programe: "programme", culturs: "cultures", tourisim: "tourism", travelling: null };
+  const errs = Object.keys(bad).filter(w => bad[w] && lo.includes(" " + w + " ")).map(w => `<s>${w}</s> → <b>${bad[w]}</b>`);
+  const q1 = /(television|tv|programme|program|film|documentar)/.test(lo), q2 = /(visit|travel|go there|going there)/.test(lo);
+  const concl = /(in conclusion|to sum up|overall|to conclude)/.test(lo);
+  const contr = (t.match(/\b(don't|doesn't|can't|won't|isn't|aren't|it's|I'm|didn't|wasn't)\b/gi) || []);
+  const opThink = /in my opinion,? i think/.test(lo);
+  const li = (ok, txt) => `<li>${ok === true ? "✅" : ok === false ? "❌" : "💡"} ${txt}</li>`;
+  return `<b>🔍 Kết quả tự soát bài</b><ul>
+    ${li(words >= 250, `Số từ: <b>${words}</b> ${words >= 250 ? "" : "(cần ít nhất 250)"}`)}
+    ${li(paras >= 4, `Số đoạn: <b>${paras}</b> ${paras >= 4 ? "" : "(nên có 4 đoạn: Intro – Body 1 – Body 2 – Conclusion; để một dòng trống giữa các đoạn)"}`)}
+    ${li(q1 && q2, `Trả lời cả hai câu hỏi: ${q1 ? "có nói về TV/phim ✓" : "<b>chưa</b> nói về TV/phim"} · ${q2 ? "có nói về việc đi tận nơi ✓" : "<b>chưa</b> nói về việc đi tận nơi"}`)}
+    ${li(rel >= 3, `Mệnh đề quan hệ (who/which/where/that): khoảng <b>${rel}</b> ${rel >= 3 ? "" : "(nên dùng ít nhất 3 câu có mệnh đề quan hệ)"}`)}
+    ${li(links.length >= 5, `Từ nối đã dùng (${links.length}): ${links.length ? links.map(l => `<i>${l}</i>`).join(", ") : "chưa có"}`)}
+    ${li(concl, concl ? "Có kết bài (In conclusion…)" : "Chưa thấy cụm kết bài: <i>In conclusion, …</i>")}
+    ${li(!errs.length, errs.length ? "Lỗi chính tả hay gặp: " + errs.join(" · ") : "Không thấy lỗi chính tả từ nối thường gặp")}
+    ${opThink ? li(false, "Tránh viết <i>In my opinion, I think…</i> (lặp ý). Chỉ dùng một trong hai.") : ""}
+    ${contr.length ? li(null, `Bài viết học thuật nên viết đầy đủ, tránh viết tắt: ${[...new Set(contr)].map(x => `<i>${x}</i>`).join(", ")}`) : ""}
+  </ul><small style="color:var(--muted)">Máy chỉ kiểm tra hình thức. Cô sẽ chấm nội dung, từ vựng và ngữ pháp.</small>`;
+}
+
+// ===================== GRAMMAR =====================
+const gnorm = s => norm(s).replace(/\bthere is\b/g, "there's").replace(/\bi have\b/g, "i've").replace(/\bhe has\b/g, "he's").replace(/\bi would\b/g, "i'd").replace(/\bcenter\b/g, "centre").replace(/\s+/g, " ").trim();
+function buildGrammar() {
+  const K = "grammar", m = $("#mount-grammar");
+  // Ex1 join
+  const g1 = [
+    ["Football is a popular sport. It is played all over the world.", [], "Football is a popular sport that / which is played all over the world."],
+    ["There's a man in my town. He can remember the name of everyone he's ever met.", ["there's a man in my town who can remember the name of everyone he's ever met", "there's a man in my town that can remember the name of everyone he's ever met"], "There's a man in my town who/that can remember the name of everyone he's ever met."],
+    ["Perfume is a famous novel. I've read it many times.", ["perfume is a famous novel which i've read many times", "perfume is a famous novel that i've read many times", "perfume is a famous novel i've read many times"], "Perfume is a famous novel which/that I've read many times. (hoặc bỏ which/that vì là tân ngữ)"],
+    ["There's a tourist information office in the town centre. You can get all the information you need there.", ["there's a tourist information office in the town centre where you can get all the information you need"], "There's a tourist information office in the town centre where you can get all the information you need."],
+    ["There's a tortoise in the zoo. It is over 150 years old.", ["there's a tortoise in the zoo which is over 150 years old", "there's a tortoise in the zoo that is over 150 years old"], "There's a tortoise in the zoo which/that is over 150 years old."],
+    ["The Angry Olive is an excellent restaurant. You can eat there for less than £10.", ["the angry olive is an excellent restaurant where you can eat for less than £10", "the angry olive is an excellent restaurant where you can eat for less than 10 pounds"], "The Angry Olive is an excellent restaurant where you can eat for less than £10."]
+  ];
+  let c = exCard(K, "1", "Join the sentences", "Write these sentence pairs as one sentence, using a relative pronoun. Remember to remove any unnecessary words (<s>it</s>, <s>he</s>, <s>there</s>).", {
+    check: () => { let s = 0; g1.forEach((g, i) => { if (!i) return; s += mark($("#g1_" + i), g[1].map(gnorm).includes(gnorm($("#g1_" + i).value))); }); return [s, 5]; },
+    key: g1.slice(1).map((g, i) => `${i + 2}. ${esc(g[2])}`).join("<br>")
+  });
+  g1.forEach((g, i) => { c.body.append(h(`<div class="row-q"><span class="n">${i + 1}</span><div><div style="margin-bottom:4px">${esc(g[0])}${!i ? ' <span class="ex-tag">(example)</span>' : ""}</div><input class="inp" id="g1_${i}" ${!i ? `value="${esc(g[2])}" disabled` : 'placeholder="→ …"'} autocomplete="off"></div></div>`)); if (i) item(K, `Ex1 – ${i + 1}`, () => $("#g1_" + i).value); });
+  m.append(c);
+
+  // Ex2 insert pronoun
+  const g2 = [
+    ["I spent two weeks on an island is famous for its wildlife.", null, "I spent two weeks on an island that/which is famous for its wildlife."],
+    ["I'm not sure people travel a lot learn more about the world.", /people (who|that) travel a lot learn/, "I'm not sure people <b>who/that</b> travel a lot learn more about the world."],
+    ["New York is the city I'd most like to live.", /city (where i'd most like to live|in which i'd most like to live|(that|which) i'd most like to live in)/, "New York is the city <b>where</b> I'd most like to live. (hoặc: the city that/which I'd most like to live <b>in</b>)"],
+    ["To get to Oxford, take the train leaves from platform 18.", /train (that|which) leaves/, "To get to Oxford, take the train <b>that/which</b> leaves from platform 18."],
+    ["Most tourists visit my country rarely explore the countryside.", /tourists (who|that) visit my country/, "Most tourists <b>who/that</b> visit my country rarely explore the countryside."],
+    ["If you visit my city, I can recommend several places might interest you.", /places (that|which) might/, "…several places <b>that/which</b> might interest you."],
+    ["On the island, there were birds would eat right out of your hand.", /birds (that|which) would/, "On the island, there were birds <b>that/which</b> would eat right out of your hand."],
+    ["There aren't many places left in the country you can get away from the crowds of tourists.", /country (where|in which) you can/, "There aren't many places left in the country <b>where</b> you can get away from the crowds of tourists."]
+  ];
+  c = exCard(K, "2", "Put the relative pronoun back", "The relative pronouns have been left out of these sentences. Sửa trực tiếp trong ô: thêm <b>who, which, that</b> (hoặc <b>where</b> cho nơi chốn) vào đúng chỗ.", {
+    check: () => { let s = 0; g2.forEach((g, i) => { if (!i) return; s += mark($("#g2_" + i), g[1].test(gnorm($("#g2_" + i).value))); }); return [s, 7]; },
+    key: g2.slice(1).map((g, i) => `${i + 2}. ${g[2]}`).join("<br>") + "<br><small>Lưu ý: câu 3 và 8 nói về <b>nơi chốn</b> và có <i>you can / I'd like to live</i> → dùng <b>where</b>.</small>"
+  });
+  g2.forEach((g, i) => { c.body.append(h(`<div class="row-q"><span class="n">${i + 1}</span><div><input class="inp" id="g2_${i}" value="${esc(i ? g[0] : g[2])}" ${!i ? "disabled" : ""} autocomplete="off"></div></div>`)); if (i) item(K, `Ex2 – ${i + 1}`, () => $("#g2_" + i).value, v => norm(v) === norm(g[0])); });
+  c.body.append(h(`<p class="tip"><b>Mẹo soát bài:</b> Câu có <b>hai động từ chia</b> mà không có từ nối (<i>Most tourists <u>visit</u> my country rarely <u>explore</u>…</i>) → thường thiếu đại từ quan hệ!</p>`));
+  m.append(c);
+
+  // Ex3 omission
+  const g3Touched = () => store.get("g3touched") === "1" || $$("#tab-grammar input[id^=g3_]:checked:not(:disabled)").length > 0;
+  document.addEventListener("change", e => { if (e.target.id && e.target.id.startsWith("g3_")) store.set("g3touched", "1"); });
+  const g3 = [["The man <u>who</u> we met last night seemed very friendly.", true, "we = chủ ngữ → who là tân ngữ"], ["The book <u>that</u> you lent me wasn't very interesting.", true, "you = chủ ngữ"], ["I met a man <u>who</u> says he can get tickets for the show tonight.", false, "who + says (động từ) → who là chủ ngữ"], ["There aren't many people <u>who</u> I know in the town.", true, "I = chủ ngữ"], ["I know of several people <u>who</u> have never been abroad.", false, "who + have (động từ)"], ["There are several bus services <u>which</u> can get you into the city centre.", false, "which + can get (động từ)"], ["My cousin Andy is someone <u>who</u> I really look up to.", true, "I = chủ ngữ"], ["Here's the money <u>which</u> you asked me for.", true, "you = chủ ngữ"], ["My brother has only two faults: everything that he says and everything <u>that</u> he does.", true, "he = chủ ngữ"], ["The woman <u>who</u> runs the tourist information office is very helpful.", false, "who + runs (động từ)"]];
+  c = exCard(K, "3", "Can we leave it out?", "In which of these sentences can we omit the relative pronoun? Tick (✓) the relevant boxes. Nhớ quy tắc: <b>sau đại từ là chủ ngữ</b> → được bỏ; <b>sau đại từ là động từ</b> → không được bỏ.", {
+    check: () => { let s = 0; if (!g3Touched()) return [0, 9]; g3.forEach((g, i) => { if (!i) return; const cb = $("#g3_" + i); const ok = cb.checked === g[1]; const op = cb.closest(".opt"); op.classList.remove("ok", "bad"); op.classList.add(ok ? "ok" : "bad"); s += ok; }); return [s, 9]; },
+    key: "Được bỏ: <b>1, 2, 4, 7, 8, 9</b> · Không được bỏ: <b>3, 5, 6, 10</b><br>" + g3.map((g, i) => `${i + 1}. ${g[1] ? "✓" : "✗"} ${g[2]}`).join(" · ")
+  });
+  g3.forEach((g, i) => { c.body.append(h(`<label class="opt"><input type="checkbox" id="g3_${i}" ${!i ? "checked disabled" : ""}><span><b>${i + 1}.</b> ${g[0]}${!i ? ' <span class="ex-tag">(example)</span>' : ""}</span></label>`)); if (i) item(K, `Ex3 – ${i + 1}`, () => !g3Touched() ? "" : $("#g3_" + i).checked ? "✓ omit" : "—"); });
+  m.append(c);
+
+  // Ex4 extension
+  c = exCard(K, "★", "Extension: your hometown", "Viết 3 câu về quê em, mỗi câu dùng một đại từ khác nhau: <b>who</b>, <b>which/that</b>, <b>where</b>. Ví dụ: <i>Ninh Bình is a city where you can take a boat trip through caves.</i>");
+  c.body.append(h(`<textarea class="inp" id="g4" rows="4" placeholder="1. … who …&#10;2. … which/that …&#10;3. … where …"></textarea>`));
+  item(K, "Extension – 3 câu", () => $("#g4").value);
+  m.append(c, submitBar(K));
+}
+
+// ===================== SPELLING =====================
+function buildSpelling() {
+  const K = "spelling", m = $("#mount-spelling");
+  const passage = "At the beginning of the last [[centry,]] people did not have as many holidays as they do now, and [[althought]] companies specialising in foreign travel existed, their customers only formed a tiny percentage of the travelling public. [[Nowdays]] it seems that everybody travels abroad for their holidays, and the world is changing as a result. [[Therfore,]] we need to ask ourselves if this is a good thing or a bad thing.\n\n[[Unfortunatly,]] I believe that mass tourism is not such a good thing. A place that has become a popular tourist destination [[sometime]] benefits, since more jobs are created for local people. However, there are also disadvantages. First of all, there are environmental [[probelms,]] since more tourists mean more pollution. Secondly, small, independent businesses struggle to compete against big companies and hotel chains that move into the area. [[Finaly,]] partly as a result of the second point above, a place that becomes popular with tourists is at risk of losing its unique cultural identity.\n\nIn [[conclucion,]] it would be fair to say that overseas travel is fun, interesting and exciting for the traveller, but in my [[oppinion]] there is usually a price to pay for the place they are visiting.";
+  const H = hiliter("sp_pass", passage, { fixed: [6] });
+  const exIdx = 6;
+  const need = ["although", "nowadays", "therefore", "unfortunately", "sometimes", "problems", "finally", "conclusion", "opinion"];
+  const c = exCard(K, "1", "Find and correct ten spelling mistakes", "① Nhấn vào <b>9 từ sai</b> còn lại để gạch chân (từ <i>centry</i> là ví dụ). ② Viết lại cách viết đúng vào ô bên dưới, theo thứ tự xuất hiện. Nhấn 🔊 để nghe cả đoạn.", {
+    check: () => {
+      const sel = H.selected(); let hit = 0, extra = 0;
+      $$(".w", H.el).forEach(w => { const i = +w.dataset.i; if (i === exIdx) return; w.classList.remove("miss", "wrong", "good"); const k = H.toks[i].k;
+        if (k && sel.has(i)) { w.classList.add("good"); hit++; } else if (k) w.classList.add("miss"); else if (sel.has(i)) { w.classList.add("wrong"); extra++; } });
+      const left = [...need]; let corr = 0;
+      for (let i = 1; i < 10; i++) { const inp = $("#spc_" + i); let v = norm(inp.value); if (v === "problem") v = "problems"; const j = left.indexOf(v); const ok = j >= 0; if (ok) left.splice(j, 1); corr += mark(inp, ok); }
+      return [Math.max(0, hit - extra) + corr, 18];
+    },
+    key: "1 century · 2 <b>although</b> · 3 <b>Nowadays</b> · 4 <b>Therefore</b> · 5 <b>Unfortunately</b> · 6 <b>sometimes</b> · 7 <b>problems</b> · 8 <b>Finally</b> · 9 <b>conclusion</b> · 10 <b>opinion</b>"
+  });
+  const sayBtn = h(`<button class="btn sm ghost" style="margin-bottom:8px">🔊 Nghe cả đoạn</button>`);
+  sayBtn.onclick = () => speak(passage.replace(/\[\[|\]\]/g, "").replace("centry", "century").replace("althought", "although").replace("Nowdays", "Nowadays").replace("Therfore", "Therefore").replace("Unfortunatly", "Unfortunately").replace("sometime benefits", "sometimes benefits").replace("probelms", "problems").replace("Finaly", "Finally").replace("conclucion", "conclusion").replace("oppinion", "opinion"), undefined, sayBtn);
+  c.body.append(sayBtn, H.el);
+  const g = h(`<div class="grid2" style="gap:4px 18px;margin-top:12px"></div>`);
+  for (let i = 0; i < 10; i++) { g.append(h(`<div class="row-q"><span class="n">${i + 1}</span><div><input class="inp" id="spc_${i}" ${!i ? 'value="century" disabled' : 'placeholder="→ correct spelling"'} autocomplete="off" spellcheck="false"></div></div>`)); if (i) item(K, `Correction ${i + 1}`, () => $("#spc_" + i).value); }
+  c.body.append(g);
+  item(K, "Underlined words", () => H.text());
+  m.append(c);
+
+  // Ex2 – which one is correct?
+  const s2 = [["nowadays", "nowdays", "now a days"], ["although", "althought", "allthough"], ["unfortunately", "unfortunatly", "unfortunatelly"], ["finally", "finaly", "finnaly"], ["therefore", "therfore", "therefor"], ["opinion", "oppinion", "opinnion"], ["conclusion", "conclucion", "conclution"], ["century", "centry", "centurie"]];
+  const order = s2.map((r, i) => { const a = [...r]; const sh = [a[(i) % 3], a[(i + 1) % 3], a[(i + 2) % 3]]; return sh; });
+  const c2 = exCard(K, "2", "Quick check · Chọn cách viết đúng", "Chọn từ viết đúng chính tả.", {
+    check: () => { let s = 0; s2.forEach((r, i) => { s += radioMark("#s2_" + i, "s2_" + i, r[0]); }); return [s, s2.length]; },
+    key: s2.map((r, i) => `${i + 1} <b>${r[0]}</b>`).join(" · ")
+  });
+  const g2 = h(`<div class="grid2" style="gap:0 18px"></div>`);
+  s2.forEach((r, i) => { g2.append(h(`<div class="row-q"><span class="n">${i + 1}</span><div id="s2_${i}" style="display:flex;gap:6px;flex-wrap:wrap">${order[i].map(o => `<label class="opt" style="flex:1 1 30%;min-width:0;margin:3px 0;padding:7px 9px"><input type="radio" name="s2_${i}" value="${o}"><span>${o}</span></label>`).join("")}</div></div>`)); item(K, `Quick ${i + 1}`, () => radioVal("s2_" + i)); });
+  c2.body.append(g2);
+  m.append(c2, submitBar(K));
+}
+
+// ===================== AUTOSAVE =====================
+function autosave() {
+  $$("input[id], textarea[id], select[id]").forEach(el => {
+    if (el.disabled || ["vSearch", "vHide", "accent", "rate", "studentName"].includes(el.id) || el.type === "checkbox") return;
+    const v = store.get("f:" + el.id); if (v !== null) el.value = v;
+  });
+  $$('input[type="radio"]').forEach(el => { if (el.disabled) return; if (store.get("c:" + el.name + ":" + el.value) === "1") el.checked = true; });
+  $$('input[type="checkbox"][id]').forEach(el => { if (el.disabled || el.id === "vHide") return; if (store.get("cb:" + el.id) === "1") el.checked = true; });
+  document.addEventListener("input", e => { const el = e.target; if (el.id && !["vSearch", "studentName"].includes(el.id) && el.matches("input:not([type=radio]):not([type=checkbox]), textarea")) store.set("f:" + el.id, el.value); });
+  document.addEventListener("change", e => {
+    const el = e.target;
+    if (el.matches("select[id]") && !["accent", "rate"].includes(el.id)) store.set("f:" + el.id, el.value);
+    if (el.type === "radio") $$(`input[name="${el.name}"]`).forEach(r => store.set("c:" + r.name + ":" + r.value, r.checked ? "1" : "0"));
+    if (el.type === "checkbox" && el.id && el.id !== "vHide") store.set("cb:" + el.id, el.checked ? "1" : "0");
+  });
+}
+
+// ===================== TABS / NAME =====================
+function goTab(t) {
+  $$(".tab-btn").forEach(x => x.classList.toggle("active", x.dataset.tab === t));
+  $$(".tab").forEach(x => x.classList.toggle("active", x.id === "tab-" + t));
+  store.set("tab", t);
+}
+function initUI() {
+  $("#tabs").addEventListener("click", e => { const b = e.target.closest(".tab-btn"); if (!b) return; goTab(b.dataset.tab); window.scrollTo({ top: $(".tabs").offsetTop, behavior: "smooth" }); });
+  $("#taskList").addEventListener("click", e => { const t = e.target.closest(".task"); if (!t) return; goTab(t.dataset.go); window.scrollTo({ top: $(".tabs").offsetTop, behavior: "smooth" }); });
+  const t = store.get("tab"); if (t && $(`.tab-btn[data-tab="${t}"]`)) goTab(t);
+  const nm = $("#studentName"); nm.value = store.get("name") || ""; nm.addEventListener("input", () => store.set("name", nm.value));
+  ["accent", "rate"].forEach(id => { const v = store.get("p:" + id); if (v) $("#" + id).value = v; $("#" + id).addEventListener("change", e => store.set("p:" + id, e.target.value)); });
+}
+
+// ===================== INIT =====================
+buildVocab(); buildPractice(); buildWriting(); buildGrammar(); buildSpelling();
+autosave(); initUI(); refreshDone();
+</script>
+</body>
+</html>
